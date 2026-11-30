@@ -10,576 +10,449 @@
   <meta name="theme-color" content="#0f172a" />
   <link rel="icon" type="image/png" href="data:image/png;base64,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" />
   <link rel="apple-touch-icon" href="data:image/png;base64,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" />
-  <title>地理背诵（七年级1-5班）</title>
+  <title>地理背诵登记（七年级1-5班）</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #e2e8f0; }
-    html { line-height: 1.5; -webkit-text-size-adjust: 100%; }
+    html { line-height: 1.45; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
       -webkit-tap-highlight-color: transparent;
-      background-color: #f8fafc;
-      color: #1e293b;
+      background-color: #f1f5f9;
+      color: #0f172a;
       min-height: 100vh;
-      padding-bottom: 3rem;
+      padding-bottom: 2.5rem;
     }
     button, input, select, textarea { font-family: inherit; font-size: 100%; margin: 0; padding: 0; color: inherit; background: transparent; }
     button { cursor: pointer; }
-    h1, h2, h3, p, pre { margin: 0; }
+    h1, h2, h3, p { margin: 0; }
     table { border-collapse: collapse; width: 100%; }
-
+    .hidden { display: none !important; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .hidden { display: none !important; }
-    .block { display: block; }
-    .flex { display: flex; }
-    .inline-flex { display: inline-flex; }
-    .grid { display: grid; }
-    .grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
-    .flex-1 { flex: 1 1 0%; }
-    .flex-col { flex-direction: column; }
-    .flex-wrap { flex-wrap: wrap; }
-    .shrink-0 { flex-shrink: 0; }
-    .items-center { align-items: center; }
-    .items-end { align-items: flex-end; }
-    .justify-between { justify-content: space-between; }
-    .justify-center { justify-content: center; }
-    .justify-end { justify-content: flex-end; }
-    .gap-1 { gap: 0.25rem; }
-    .gap-1\.5 { gap: 0.375rem; }
-    .gap-2 { gap: 0.5rem; }
-    .gap-3 { gap: 0.75rem; }
 
-    .space-y-1 > * + * { margin-top: 0.25rem; }
-    .space-y-1\.5 > * + * { margin-top: 0.375rem; }
-    .space-y-2 > * + * { margin-top: 0.5rem; }
-    .space-y-2\.5 > * + * { margin-top: 0.625rem; }
-    .space-y-3 > * + * { margin-top: 0.75rem; }
-    .space-y-4 > * + * { margin-top: 1rem; }
-
-    .divide-y > * + * { border-top-width: 1px; border-color: #f1f5f9; }
-    .divide-slate-100 > * + * { border-color: #f1f5f9; }
-
-    .sticky { position: sticky; }
-    .fixed { position: fixed; }
-    .relative { position: relative; }
-    .inset-0 { inset: 0; }
-    .top-0 { top: 0; }
-    .bottom-5 { bottom: 1.25rem; }
-    .left-1\/2 { left: 50%; }
-    .-translate-x-1\/2 { transform: translateX(-50%); }
-    .z-30 { z-index: 30; }
-    .z-50 { z-index: 50; }
-
-    .w-6 { width: 1.5rem; }
-    .h-6 { height: 1.5rem; }
-    .h-64 { height: 16rem; }
-    .w-full { width: 100%; }
-    .min-w-0 { min-width: 0; }
-    .max-w-5xl { max-width: 64rem; }
-    .max-w-sm { max-width: 24rem; }
-    .max-w-\[180px\] { max-width: 180px; }
-    .max-h-96 { max-height: 24rem; }
-    .max-h-\[85vh\] { max-height: 85vh; }
-    .max-h-\[88vh\] { max-height: 88vh; }
-    .min-h-screen { min-height: 100vh; }
-
-    .mx-auto { margin-left: auto; margin-right: auto; }
-    .ml-0\.5 { margin-left: 0.125rem; }
-    .ml-1 { margin-left: 0.25rem; }
-    .mt-0\.5 { margin-top: 0.125rem; }
-    .mb-2 { margin-bottom: 0.5rem; }
-    .mb-3 { margin-bottom: 0.75rem; }
-
-    .p-0 { padding: 0; }
-    .p-1 { padding: 0.25rem; }
-    .p-2\.5 { padding: 0.625rem; }
-    .p-3 { padding: 0.75rem; }
-    .p-4 { padding: 1rem; }
-    .p-5 { padding: 1.25rem; }
-    .px-1 { padding-left: 0.25rem; padding-right: 0.25rem; }
-    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
-    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
-    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
-    .px-4 { padding-left: 1rem; padding-right: 1rem; }
-    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
-    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
-    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
-    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
-    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
-    .py-12 { padding-top: 3rem; padding-bottom: 3rem; }
-    .pt-1 { padding-top: 0.25rem; }
-    .pt-2 { padding-top: 0.5rem; }
-    .pt-3 { padding-top: 0.75rem; }
-    .pb-2 { padding-bottom: 0.5rem; }
-    .pb-12 { padding-bottom: 3rem; }
-    .pl-2 { padding-left: 0.5rem; }
-    .pl-3 { padding-left: 0.75rem; }
-    .pr-3 { padding-right: 0.75rem; }
-    .pr-8 { padding-right: 2rem; }
-
-    .text-\[11px\] { font-size: 11px; line-height: 1rem; }
-    .text-xs { font-size: 0.75rem; line-height: 1rem; }
-    .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
-    .text-base { font-size: 1rem; line-height: 1.5rem; }
-    .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
-    .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
-    .text-2xl { font-size: 1.5rem; line-height: 2rem; }
-    .font-normal { font-weight: 400; }
-    .font-medium { font-weight: 500; }
-    .font-semibold { font-weight: 600; }
-    .font-bold { font-weight: 700; }
-    .leading-none { line-height: 1; }
-    .leading-tight { line-height: 1.25; }
-    .leading-relaxed { line-height: 1.625; }
-    .text-left { text-align: left; }
-    .text-center { text-align: center; }
-    .text-right { text-align: right; }
-    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .whitespace-nowrap { white-space: nowrap; }
-    .whitespace-pre-wrap { white-space: pre-wrap; }
-    .underline { text-decoration-line: underline; }
-    .underline-offset-4 { text-underline-offset: 4px; }
-    .decoration-slate-300 { text-decoration-color: #cbd5e1; }
-
-    .overflow-x-auto { overflow-x: auto; }
-    .overflow-y-auto { overflow-y: auto; }
-
-    .rounded { border-radius: 0.25rem; }
-    .rounded-md { border-radius: 0.375rem; }
-    .rounded-lg { border-radius: 0.5rem; }
-    .rounded-xl { border-radius: 0.75rem; }
-    .rounded-2xl { border-radius: 1rem; }
-    .rounded-t-2xl { border-top-left-radius: 1rem; border-top-right-radius: 1rem; }
-    .rounded-full { border-radius: 9999px; }
-
-    .border { border-width: 1px; }
-    .border-2 { border-width: 2px; }
-    .border-b { border-bottom-width: 1px; }
-    .border-t { border-top-width: 1px; }
-    .border-dashed { border-style: dashed; }
-
-    .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05); }
-    .shadow-md { box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1); }
-    .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1); }
-    .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1); }
-
-    .opacity-75 { opacity: 0.75; }
-    .opacity-85 { opacity: 0.85; }
-    .ring-2 { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #3b82f6; }
-    .transition { transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1); }
-
-    /* Colors */
-    .bg-white { background-color: #ffffff; }
-    .bg-black\/50 { background-color: rgba(0,0,0,0.5); }
-    .bg-slate-50 { background-color: #f8fafc; }
-    .bg-slate-100 { background-color: #f1f5f9; }
-    .bg-slate-200 { background-color: #e2e8f0; }
-    .bg-slate-600 { background-color: #475569; }
-    .bg-slate-700 { background-color: #334155; }
-    .bg-slate-900 { background-color: #0f172a; }
-    .bg-blue-50 { background-color: #eff6ff; }
-    .bg-blue-600 { background-color: #2563eb; }
-    .bg-emerald-50 { background-color: #ecfdf5; }
-    .bg-emerald-500 { background-color: #10b981; }
-    .bg-emerald-600 { background-color: #059669; }
-    .bg-amber-50 { background-color: #fffbeb; }
-    .bg-amber-500 { background-color: #f59e0b; }
-    .bg-rose-50 { background-color: #fff1f2; }
-    .bg-rose-500 { background-color: #f43f5e; }
-    .bg-rose-600 { background-color: #e11d48; }
-    .bg-violet-600 { background-color: #7c3aed; }
-
-    .text-white { color: #ffffff; }
-    .text-slate-300 { color: #cbd5e1; }
-    .text-slate-400 { color: #94a3b8; }
-    .text-slate-500 { color: #64748b; }
-    .text-slate-600 { color: #475569; }
-    .text-slate-700 { color: #334155; }
-    .text-slate-800 { color: #1e293b; }
-    .text-slate-900 { color: #0f172a; }
-    .text-blue-700 { color: #1d4ed8; }
-    .text-blue-800 { color: #1e40af; }
-    .text-blue-900 { color: #1e3a8a; }
-    .text-emerald-700 { color: #047857; }
-    .text-emerald-800 { color: #065f46; }
-    .text-emerald-900 { color: #064e3b; }
-    .text-amber-500 { color: #f59e0b; }
-    .text-amber-700 { color: #b45309; }
-    .text-amber-800 { color: #92400e; }
-    .text-rose-700 { color: #be123c; }
-    .text-rose-800 { color: #9f1239; }
-
-    .border-slate-100 { border-color: #f1f5f9; }
-    .border-slate-200 { border-color: #e2e8f0; }
-    .border-slate-300 { border-color: #cbd5e1; }
-    .border-blue-200 { border-color: #bfdbfe; }
-    .border-blue-300 { border-color: #93c5fd; }
-    .border-blue-600 { border-color: #2563eb; }
-    .border-emerald-200 { border-color: #a7f3d0; }
-    .border-emerald-600 { border-color: #059669; }
-    .border-amber-200 { border-color: #fde68a; }
-    .border-amber-500 { border-color: #f59e0b; }
-    .border-rose-200 { border-color: #fecdd3; }
-    .border-rose-600 { border-color: #e11d48; }
-    .border-slate-600 { border-color: #475569; }
-    .border-slate-900 { border-color: #0f172a; }
-
-    .hover\:bg-slate-100:hover { background-color: #f1f5f9; }
-    .hover\:bg-slate-200:hover { background-color: #e2e8f0; }
-    .hover\:bg-slate-600:hover { background-color: #475569; }
-    .hover\:bg-slate-700:hover { background-color: #334155; }
-    .hover\:bg-blue-50:hover { background-color: #eff6ff; }
-    .hover\:bg-blue-100:hover { background-color: #dbeafe; }
-    .hover\:bg-blue-500:hover { background-color: #3b82f6; }
-    .hover\:bg-blue-700:hover { background-color: #1d4ed8; }
-    .hover\:bg-emerald-50:hover { background-color: #ecfdf5; }
-    .hover\:bg-emerald-500:hover { background-color: #10b981; }
-    .hover\:bg-amber-50:hover { background-color: #fffbeb; }
-    .hover\:bg-amber-100:hover { background-color: #fef3c7; }
-    .hover\:bg-rose-50:hover { background-color: #fff1f2; }
-    .hover\:bg-rose-100:hover { background-color: #ffe4e6; }
-    .hover\:bg-violet-500:hover { background-color: #8b5cf6; }
-    .hover\:text-blue-700:hover { color: #1d4ed8; }
-    .hover\:text-slate-600:hover { color: #475569; }
-    .hover\:text-slate-900:hover { color: #0f172a; }
-    .focus\:outline-none:focus { outline: none; }
-    .focus\:ring-2:focus { box-shadow: 0 0 0 2px #3b82f6; }
-
-    @media (min-width: 640px) {
-      .sm\:p-4 { padding: 1rem; }
-      .sm\:px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
-      .sm\:gap-2 { gap: 0.5rem; }
-      .sm\:flex-row { flex-direction: row; }
-      .sm\:flex-none { flex: none; }
-      .sm\:flex-nowrap { flex-wrap: nowrap; }
-      .sm\:items-center { align-items: center; }
-      .sm\:max-w-md { max-width: 28rem; }
-      .sm\:max-w-lg { max-width: 32rem; }
-      .sm\:rounded-2xl { border-radius: 1rem; }
-      .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
-      .sm\:text-lg { font-size: 1.125rem; line-height: 1.75rem; }
-      .sm\:text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+    /* Header */
+    .app-header {
+      position: sticky; top: 0; z-index: 30;
+      background: #0f172a; color: #fff;
+      box-shadow: 0 2px 8px rgba(15,23,42,0.15);
     }
-    @media (min-width: 768px) {
-      .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .header-top {
+      max-width: 900px; margin: 0 auto;
+      padding: 10px 14px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .header-title { font-size: 16px; font-weight: 700; }
+    .header-sub { font-size: 11px; color: #94a3b8; margin-top: 1px; }
+    .header-actions { display: flex; align-items: center; gap: 6px; }
+    .btn-top {
+      padding: 6px 10px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      background: #334155; color: #fff;
+    }
+    .btn-top.primary { background: #059669; }
+
+    .nav-bar {
+      background: #fff; color: #334155;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .nav-inner {
+      max-width: 900px; margin: 0 auto;
+      padding: 8px 14px 10px;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .mode-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .segmented {
+      display: inline-flex; background: #f1f5f9; padding: 3px; border-radius: 10px; gap: 3px;
+    }
+    .seg-btn {
+      padding: 5px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; color: #64748b;
+    }
+    .seg-btn.active {
+      background: #fff; color: #0f172a; box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    .btn-undo {
+      padding: 5px 10px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      background: #fef3c7; color: #92400e; border: 1px solid #fde68a;
+    }
+
+    .pill-row {
+      display: flex; align-items: center; gap: 6px; overflow-x: auto;
+    }
+    .pill {
+      padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      border: 1px solid #e2e8f0; background: #f8fafc; color: #475569; white-space: nowrap; flex-shrink: 0;
+    }
+    .pill.active-cls { background: #0f172a; color: #fff; border-color: #0f172a; }
+    .pill.ch-pill { border-radius: 8px; background: #fff; }
+    .pill.active-ch { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+    /* Main container */
+    .main-wrap { max-width: 900px; margin: 0 auto; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+
+    /* 3-stat strip */
+    .stat-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .stat-box {
+      padding: 8px 10px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: left;
+      transition: transform 0.1s;
+    }
+    .stat-box.pass { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+    .stat-box.fail { background: #fff1f2; border-color: #fecdd3; color: #9f1239; }
+    .stat-box.todo { background: #f8fafc; border-color: #cbd5e1; color: #334155; }
+    .stat-box.selected { box-shadow: 0 0 0 2px #2563eb; }
+    .stat-label { font-size: 11px; font-weight: 600; opacity: 0.85; }
+    .stat-num { font-size: 18px; font-weight: 800; line-height: 1.2; margin-top: 2px; }
+    .stat-num span { font-size: 11px; font-weight: 500; margin-left: 3px; opacity: 0.8; }
+
+    /* Search & sort */
+    .filter-row { display: flex; gap: 8px; }
+    .search-box {
+      flex: 1; background: #fff; border: 1px solid #cbd5e1; border-radius: 10px;
+      padding: 7px 10px; font-size: 13px; outline: none;
+    }
+    .search-box:focus { border-color: #2563eb; box-shadow: 0 0 0 2px rgba(37,99,235,0.15); }
+    .select-box {
+      background: #fff; border: 1px solid #cbd5e1; border-radius: 10px;
+      padding: 7px 8px; font-size: 12px; font-weight: 500; outline: none;
+    }
+
+    /* Compact student rows */
+    .student-list { display: flex; flex-direction: column; gap: 6px; }
+    .stu-row {
+      background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;
+      padding: 8px 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .stu-left { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; }
+    .badge-cls {
+      font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 6px;
+      background: #f1f5f9; color: #475569; flex-shrink: 0;
+    }
+    .badge-rank {
+      font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 6px;
+      background: #eff6ff; color: #1d4ed8; flex-shrink: 0;
+    }
+    .stu-name {
+      font-size: 14px; font-weight: 700; color: #0f172a;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      text-decoration: underline; text-decoration-color: #cbd5e1; text-underline-offset: 3px;
+    }
+    .stu-note-dot {
+      font-size: 10px; padding: 1px 5px; border-radius: 4px;
+      background: #fef3c7; color: #92400e; flex-shrink: 0; max-width: 72px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .stu-btns { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .st-btn {
+      padding: 6px 9px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      border: 1px solid #e2e8f0; background: #fff; color: #64748b;
+    }
+    .st-btn.act-pass { background: #059669; color: #fff; border-color: #059669; }
+    .st-btn.act-fail { background: #e11d48; color: #fff; border-color: #e11d48; }
+    .st-btn.act-todo { background: #475569; color: #fff; border-color: #475569; }
+
+    /* Parent Share / Screenshot View */
+    .share-card {
+      background: #fff; border: 1px solid #e2e8f0; border-radius: 16px;
+      padding: 14px; box-shadow: 0 2px 6px rgba(15,23,42,0.04);
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .share-header {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
+      border-bottom: 1px solid #f1f5f9; padding-bottom: 10px;
+    }
+    .share-title { font-size: 16px; font-weight: 800; color: #0f172a; }
+    .share-meta { font-size: 12px; color: #64748b; margin-top: 2px; }
+    .share-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .btn-sm {
+      padding: 5px 10px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      background: #f1f5f9; color: #334155; border: 1px solid #e2e8f0;
+    }
+    .btn-sm.dark { background: #0f172a; color: #fff; border-color: #0f172a; }
+
+    .group-box {
+      border-radius: 12px; padding: 10px 12px; border: 1px solid #e2e8f0;
+    }
+    .group-box.pass { background: #ecfdf5; border-color: #a7f3d0; }
+    .group-box.fail { background: #fff1f2; border-color: #fecdd3; }
+    .group-box.todo { background: #f8fafc; border-color: #cbd5e1; }
+    .group-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 13px; font-weight: 800; margin-bottom: 8px;
+    }
+    .group-box.pass .group-head { color: #065f46; }
+    .group-box.fail .group-head { color: #9f1239; }
+    .group-box.todo .group-head { color: #334155; }
+
+    .name-grid {
+      display: flex; flex-wrap: wrap; gap: 6px;
+    }
+    .name-chip {
+      font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 7px;
+      background: rgba(255,255,255,0.88); border: 1px solid rgba(0,0,0,0.06);
+      color: #0f172a;
+    }
+    .name-chip span { color: #64748b; font-weight: 500; margin-right: 3px; font-size: 11px; }
+
+    /* Matrix table for 6-chapter overview */
+    .matrix-wrap { overflow-x: auto; }
+    .matrix-tbl th, .matrix-tbl td {
+      padding: 6px 4px; text-align: center; font-size: 12px; border-bottom: 1px solid #f1f5f9;
+    }
+    .matrix-tbl th { font-weight: 700; color: #475569; background: #f8fafc; }
+    .matrix-tbl td.name-col, .matrix-tbl th.name-col { text-align: left; padding-left: 6px; white-space: nowrap; }
+    .mk-pass { color: #059669; font-weight: 800; }
+    .mk-fail { color: #e11d48; font-weight: 800; }
+    .mk-todo { color: #94a3b8; }
+
+    /* Modals & Toast */
+    .modal-mask {
+      position: fixed; inset: 0; z-index: 50; background: rgba(15,23,42,0.5);
+      display: flex; align-items: flex-end; justify-content: center;
+    }
+    @media (min-width: 640px) { .modal-mask { align-items: center; padding: 16px; } }
+    .modal-body {
+      background: #fff; width: 100%; max-width: 440px;
+      border-radius: 18px 18px 0 0; padding: 18px;
+      max-height: 86vh; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 12px;
+      box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+    }
+    @media (min-width: 640px) { .modal-body { border-radius: 18px; } }
+    .modal-head { display: flex; align-items: center; justify-content: space-between; }
+    .modal-title { font-size: 16px; font-weight: 700; }
+    .btn-close { font-size: 18px; color: #64748b; padding: 4px 8px; }
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 60;
+      background: #0f172a; color: #fff; padding: 8px 16px; border-radius: 999px;
+      font-size: 13px; box-shadow: 0 6px 16px rgba(0,0,0,0.2);
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 min-h-screen pb-12">
+<body>
 
-  <!-- Sticky Top Header -->
-  <header class="sticky top-0 z-30 bg-slate-900 text-white shadow-md">
-    <div class="max-w-5xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
-      <div class="min-w-0">
-        <h1 class="text-base sm:text-lg font-bold truncate">七年级地理背诵登记助手</h1>
-        <p class="text-xs text-slate-300 truncate">1-5班 · 期中班排序号 · 课堂抽背与统计</p>
+  <header class="app-header">
+    <div class="header-top">
+      <div>
+        <div class="header-title">七年级地理背诵登记</div>
+        <div class="header-sub">1-5班 · 期中班排 · 三态极简版</div>
       </div>
-      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <button id="btn-open-pwa" type="button" class="px-2.5 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-blue-600 hover:bg-blue-500 active:bg-blue-700 transition">
-          添加到桌面
-        </button>
-        <button id="btn-open-import" type="button" class="px-2.5 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-slate-700 hover:bg-slate-600 active:bg-slate-500 transition">
-          导入名单
-        </button>
-        <button id="btn-export-csv" type="button" class="px-2.5 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 transition">
-          导出表格
-        </button>
+      <div class="header-actions">
+        <button id="btn-open-tools" type="button" class="btn-top">更多工具</button>
+        <button id="btn-export-csv" type="button" class="btn-top primary">导出表格</button>
       </div>
     </div>
 
-    <!-- Primary View Navigation + Class & Chapter Bar -->
-    <div class="bg-white text-slate-700 border-b border-slate-200">
-      <div class="max-w-5xl mx-auto px-3 sm:px-5 pt-2 pb-2 space-y-2">
-        <!-- View Switcher + Quick Tools -->
-        <div class="flex items-center justify-between gap-2 flex-wrap">
-          <div id="view-tabs" class="inline-flex rounded-xl bg-slate-100 p-1 gap-1">
-            <button type="button" data-view="record" class="px-3 py-1 text-xs sm:text-sm font-semibold rounded-lg bg-white text-slate-900 shadow-sm transition">背诵登记</button>
-            <button type="button" data-view="stats" class="px-3 py-1 text-xs sm:text-sm font-medium rounded-lg text-slate-600 hover:text-slate-900 transition">班级统计</button>
-            <button type="button" data-view="followup" class="px-3 py-1 text-xs sm:text-sm font-medium rounded-lg text-slate-600 hover:text-slate-900 transition">督促名单</button>
+    <div class="nav-bar">
+      <div class="nav-inner">
+        <div class="mode-row">
+          <div id="view-tabs" class="segmented">
+            <button type="button" data-view="record" class="seg-btn active">登记打卡</button>
+            <button type="button" data-view="share" class="seg-btn">家长群总览(截屏)</button>
+            <button type="button" data-view="compare" class="seg-btn">班级对比</button>
           </div>
-          <div class="flex items-center gap-1.5">
-            <button id="btn-undo" type="button" class="hidden px-2.5 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition">
-              撤销
-            </button>
-            <button id="btn-random-pick" type="button" class="px-2.5 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-violet-600 text-white hover:bg-violet-500 transition">
-              随机抽背
-            </button>
-            <button id="btn-manage-chapters" type="button" class="px-2.5 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">
-              章节设置
-            </button>
-          </div>
+          <button id="btn-undo" type="button" class="btn-undo hidden">撤销</button>
         </div>
-
-        <!-- Classes -->
-        <div id="class-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
-        <!-- Chapters -->
-        <div id="chapter-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+        <div id="class-tabs" class="pill-row no-scrollbar"></div>
+        <div id="chapter-tabs" class="pill-row no-scrollbar"></div>
       </div>
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-3 sm:px-5 pt-3 space-y-3">
+  <main class="main-wrap">
 
-    <!-- VIEW 1: RECORD -->
-    <div id="view-record" class="space-y-3">
-      <!-- Stats Cards -->
-      <section id="stats-grid" class="grid grid-cols-4 gap-2"></section>
+    <!-- VIEW 1: COMPACT RECORDING -->
+    <div id="view-record" class="space-y" style="display:flex;flex-direction:column;gap:10px;">
+      <section id="stats-grid" class="stat-strip"></section>
 
-      <!-- Search, Status Filter, Sort & Batch -->
-      <section class="flex flex-col sm:flex-row gap-2">
-        <div class="relative flex-1">
-          <input id="search-input" type="search" placeholder="搜索学生姓名、学号或备注..." class="w-full pl-3 pr-8 py-2 text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500" />
-        </div>
-        <div class="flex items-center gap-2 flex-wrap sm:flex-nowrap">
-          <select id="status-filter" class="flex-1 sm:flex-none px-3 py-2 text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <option value="全部">全部状态</option>
-            <option value="通过">只看：通过</option>
-            <option value="复背">只看：复背</option>
-            <option value="未通过">只看：未通过</option>
-            <option value="未检查">只看：未检查</option>
-            <option value="重点关注">只看：★重点关注</option>
-          </select>
-          <select id="sort-mode" class="flex-1 sm:flex-none px-3 py-2 text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <option value="rank">按期中班排</option>
-            <option value="need_review">未通过/复背优先</option>
-            <option value="stu_id">按学号排序</option>
-          </select>
-          <button id="btn-batch-pass" type="button" class="px-3 py-2 text-xs sm:text-sm font-medium rounded-xl bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 whitespace-nowrap">
-            全部设为通过
-          </button>
-        </div>
+      <section class="filter-row">
+        <input id="search-input" type="search" placeholder="搜索姓名、学号或备注..." class="search-box" />
+        <select id="sort-mode" class="select-box">
+          <option value="rank">按期中班排</option>
+          <option value="todo_first">未通过/未检查优先</option>
+          <option value="stu_id">按学号</option>
+        </select>
       </section>
 
-      <!-- Student List -->
-      <section id="student-list" class="space-y-2.5"></section>
+      <section id="student-list" class="student-list"></section>
 
-      <!-- Empty State -->
-      <div id="empty-state" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200">
-        <p class="text-slate-500 text-sm">当前筛选条件下没有匹配的学生</p>
+      <div id="empty-state" class="hidden" style="text-align:center;padding:40px 16px;background:#fff;border-radius:14px;border:1px solid #e2e8f0;color:#64748b;font-size:13px;">
+        当前筛选条件下没有匹配的学生
       </div>
     </div>
 
-    <!-- VIEW 2: STATS DASHBOARD -->
-    <div id="view-stats" class="hidden space-y-4">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
-          <h2 class="text-sm font-bold text-slate-900 mb-2">各班当前章节通过率对比</h2>
-          <div id="chart-class-pass" class="relative h-64"></div>
+    <!-- VIEW 2: PARENT SHARE / SCREENSHOT -->
+    <div id="view-share" class="hidden">
+      <div class="share-card">
+        <div class="share-header">
+          <div>
+            <div id="share-title" class="share-title"></div>
+            <div id="share-meta" class="share-meta"></div>
+          </div>
+          <div class="share-tools">
+            <button id="btn-toggle-share-mode" type="button" class="btn-sm">切到六章全览表</button>
+            <button id="btn-copy-share" type="button" class="btn-sm dark">复制名单</button>
+          </div>
         </div>
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
-          <h2 class="text-sm font-bold text-slate-900 mb-2">各章节整体通过率趋势</h2>
-          <div id="chart-chapter-trend" class="relative h-64"></div>
+
+        <!-- Mode A: Single Chapter 3-Group Screenshot View -->
+        <div id="share-groups" style="display:flex;flex-direction:column;gap:10px;"></div>
+
+        <!-- Mode B: 6-Chapter Compact Matrix -->
+        <div id="share-matrix" class="hidden matrix-wrap"></div>
+      </div>
+    </div>
+
+    <!-- VIEW 3: CLASS COMPARISON -->
+    <div id="view-compare" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;">
+        <div class="share-card">
+          <div id="cmp-bar-title" style="font-size:14px;font-weight:700;color:#0f172a;">各班通过率对比</div>
+          <div id="cmp-bar-chart" style="height:220px;"></div>
+        </div>
+        <div class="share-card">
+          <div id="cmp-line-title" style="font-size:14px;font-weight:700;color:#0f172a;">各章节整体通过率趋势</div>
+          <div id="cmp-line-chart" style="height:220px;"></div>
         </div>
       </div>
-
-      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm overflow-x-auto">
-        <h2 class="text-sm font-bold text-slate-900 mb-3">各班背诵明细统计表（<span id="stats-table-chapter"></span>）</h2>
-        <table class="w-full text-xs sm:text-sm text-left border-collapse">
+      <div class="share-card" style="overflow-x:auto;">
+        <div id="cmp-table-title" style="font-size:14px;font-weight:700;color:#0f172a;">1-5班背诵情况明细对比</div>
+        <table class="matrix-tbl" style="margin-top:4px;">
           <thead>
-            <tr class="border-b border-slate-200 text-slate-500">
-              <th class="py-2 pr-3">班级</th>
-              <th class="py-2 px-2 text-right">总人数</th>
-              <th class="py-2 px-2 text-right text-emerald-700">通过</th>
-              <th class="py-2 px-2 text-right text-amber-700">复背</th>
-              <th class="py-2 px-2 text-right text-rose-700">未通过</th>
-              <th class="py-2 px-2 text-right text-slate-600">未检查</th>
-              <th class="py-2 pl-2 text-right">通过率</th>
+            <tr>
+              <th class="name-col">班级</th>
+              <th>总人数</th>
+              <th style="color:#059669;">通过</th>
+              <th style="color:#e11d48;">未通过</th>
+              <th style="color:#64748b;">未检查</th>
+              <th style="color:#1d4ed8;">通过率</th>
             </tr>
           </thead>
-          <tbody id="stats-table-body" class="divide-y divide-slate-100"></tbody>
+          <tbody id="cmp-table-body"></tbody>
         </table>
-      </div>
-    </div>
-
-    <!-- VIEW 3: FOLLOW-UP LIST -->
-    <div id="view-followup" class="hidden space-y-3">
-      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
-        <div class="flex items-center justify-between gap-2 flex-wrap">
-          <div>
-            <h2 class="text-base font-bold text-slate-900">待督促/补背名单</h2>
-            <p id="followup-subtitle" class="text-xs text-slate-500 mt-0.5"></p>
-          </div>
-          <button id="btn-copy-followup" type="button" class="px-3 py-2 text-xs sm:text-sm font-medium rounded-xl bg-slate-900 text-white hover:bg-slate-700 transition">
-            一键复制催背名单
-          </button>
-        </div>
-        <div class="flex items-center gap-2 flex-wrap">
-          <label class="inline-flex items-center gap-1.5 text-xs sm:text-sm bg-rose-50 text-rose-800 px-2.5 py-1 rounded-lg border border-rose-200 cursor-pointer">
-            <input type="checkbox" class="followup-status-chk" value="未通过" checked /> 未通过
-          </label>
-          <label class="inline-flex items-center gap-1.5 text-xs sm:text-sm bg-amber-50 text-amber-800 px-2.5 py-1 rounded-lg border border-amber-200 cursor-pointer">
-            <input type="checkbox" class="followup-status-chk" value="复背" checked /> 复背
-          </label>
-          <label class="inline-flex items-center gap-1.5 text-xs sm:text-sm bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg border border-slate-200 cursor-pointer">
-            <input type="checkbox" class="followup-status-chk" value="未检查" /> 未检查
-          </label>
-        </div>
-        <pre id="followup-preview" class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700 whitespace-pre-wrap leading-relaxed max-h-96 overflow-y-auto"></pre>
       </div>
     </div>
 
   </main>
 
-  <!-- Random Pick Modal -->
-  <div id="random-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full sm:max-w-md rounded-t-2xl sm:rounded-2xl p-5 space-y-4 shadow-xl">
-      <div class="flex items-center justify-between">
-        <h2 class="text-base font-bold text-slate-900">课堂随机抽背</h2>
-        <button id="btn-close-random" type="button" class="text-slate-400 hover:text-slate-600 text-lg px-2">✕</button>
-      </div>
-      <div id="random-card" class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-2">
-        <div id="random-meta" class="text-xs font-medium text-slate-500"></div>
-        <div id="random-name" class="text-2xl font-bold text-slate-900"></div>
-        <div id="random-cur-status" class="text-xs text-slate-500"></div>
-      </div>
-      <div id="random-status-btns" class="grid grid-cols-4 gap-1.5">
-        <button type="button" data-rand-status="通过" class="py-2 rounded-xl text-xs sm:text-sm font-medium bg-emerald-600 text-white">通过</button>
-        <button type="button" data-rand-status="复背" class="py-2 rounded-xl text-xs sm:text-sm font-medium bg-amber-500 text-white">复背</button>
-        <button type="button" data-rand-status="未通过" class="py-2 rounded-xl text-xs sm:text-sm font-medium bg-rose-600 text-white">未通过</button>
-        <button type="button" data-rand-status="未检查" class="py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-600 text-white">未检查</button>
-      </div>
-      <div class="flex justify-between items-center pt-1">
-        <span class="text-xs text-slate-500">优先从当前班级未通过/复背/未检查中抽取</span>
-        <button id="btn-next-random" type="button" class="px-4 py-2 text-sm font-medium rounded-xl bg-violet-600 text-white hover:bg-violet-500">换一位</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Chapter Management Modal -->
-  <div id="chapters-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full sm:max-w-md rounded-t-2xl sm:rounded-2xl p-5 space-y-4 shadow-xl max-h-[85vh] overflow-y-auto">
-      <div class="flex items-center justify-between">
-        <h2 class="text-base font-bold text-slate-900">背诵章节与内容设置</h2>
-        <button id="btn-close-chapters" type="button" class="text-slate-400 hover:text-slate-600 text-lg px-2">✕</button>
-      </div>
-      <div id="chapters-edit-list" class="space-y-2"></div>
-      <div class="flex items-center gap-2 pt-2 border-t border-slate-100">
-        <input id="new-chapter-name" type="text" placeholder="新增背诵任务（如：期中必背图）" class="flex-1 px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500" />
-        <button id="btn-add-chapter" type="button" class="px-3 py-2 text-sm font-medium rounded-xl bg-blue-600 text-white hover:bg-blue-700">添加</button>
-      </div>
-      <div class="flex justify-end">
-        <button id="btn-save-chapters" type="button" class="px-4 py-2 text-sm font-medium rounded-xl bg-slate-900 text-white">保存设置</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Student Detail Modal (All Chapters for One Student) -->
-  <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl p-5 space-y-4 shadow-xl max-h-[88vh] overflow-y-auto">
-      <div class="flex items-center justify-between gap-2">
+  <!-- Student Detail Modal (All 6 Chapters + Note) -->
+  <div id="detail-modal" class="hidden modal-mask">
+    <div class="modal-body">
+      <div class="modal-head">
         <div>
-          <h2 id="detail-title" class="text-base font-bold text-slate-900">学生背诵档案</h2>
-          <p id="detail-subtitle" class="text-xs text-slate-500 mt-0.5"></p>
+          <div id="detail-title" class="modal-title">学生背诵档案</div>
+          <div id="detail-subtitle" style="font-size:12px;color:#64748b;margin-top:2px;"></div>
         </div>
-        <button id="btn-close-detail" type="button" class="text-slate-400 hover:text-slate-600 text-lg px-2">✕</button>
+        <button id="btn-close-detail" type="button" class="btn-close">✕</button>
       </div>
-      <div id="detail-chapters-list" class="space-y-2"></div>
-      <div class="pt-2 border-t border-slate-100 flex items-center justify-between">
-        <button id="btn-detail-note" type="button" class="px-3 py-2 text-xs sm:text-sm rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200">编辑备注</button>
-        <button id="btn-ok-detail" type="button" class="px-4 py-2 text-sm font-medium rounded-xl bg-slate-900 text-white">完成</button>
+      <div id="detail-chapters-list" style="display:flex;flex-direction:column;gap:8px;"></div>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:8px;border-top:1px solid #f1f5f9;">
+        <label style="font-size:12px;font-weight:600;color:#475569;">备注</label>
+        <input id="detail-note-input" type="text" placeholder="输入备注（如：请假补背、第2段需加强）" style="width:100%;padding:8px 10px;border:1px solid #cbd5e1;border-radius:10px;font-size:13px;" />
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button id="btn-save-detail" type="button" style="padding:8px 16px;border-radius:10px;background:#0f172a;color:#fff;font-size:13px;font-weight:600;">保存并关闭</button>
       </div>
     </div>
   </div>
 
-  <!-- Note Edit Modal -->
-  <div id="note-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full sm:max-w-md rounded-t-2xl sm:rounded-2xl p-5 space-y-4 shadow-xl">
-      <div class="flex items-center justify-between">
-        <h2 id="note-modal-title" class="text-base font-bold text-slate-900">编辑备注</h2>
-        <button id="btn-close-note" type="button" class="text-slate-400 hover:text-slate-600 text-lg px-2">✕</button>
+  <!-- Tools Modal (Random Pick, Chapters, Import/Backup, Reset) -->
+  <div id="tools-modal" class="hidden modal-mask">
+    <div class="modal-body">
+      <div class="modal-head">
+        <div class="modal-title">更多工具与备份</div>
+        <button id="btn-close-tools" type="button" class="btn-close">✕</button>
       </div>
-      <textarea id="note-textarea" rows="3" placeholder="输入背诵备注（如：第3段需加强、请假补背等）" class="w-full p-3 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
-      <div class="flex justify-end gap-2">
-        <button id="btn-cancel-note" type="button" class="px-4 py-2 text-sm rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200">取消</button>
-        <button id="btn-save-note" type="button" class="px-4 py-2 text-sm font-medium rounded-xl bg-blue-600 text-white hover:bg-blue-700">保存备注</button>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <button id="btn-random-pick" type="button" style="padding:10px;border-radius:12px;background:#7c3aed;color:#fff;font-size:13px;font-weight:600;">课堂随机抽背</button>
+        <button id="btn-batch-pass" type="button" style="padding:10px;border-radius:12px;background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;font-size:13px;font-weight:600;">当前页全部通过</button>
+        <button id="btn-export-json" type="button" style="padding:10px;border-radius:12px;background:#f8fafc;color:#334155;border:1px solid #e2e8f0;font-size:13px;font-weight:600;">下载 JSON 备份</button>
+        <button id="btn-manage-chapters" type="button" style="padding:10px;border-radius:12px;background:#f8fafc;color:#334155;border:1px solid #e2e8f0;font-size:13px;font-weight:600;">修改章节名称</button>
+      </div>
+
+      <label style="display:block;text-align:center;padding:10px;border-radius:12px;border:2px dashed #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:13px;font-weight:600;cursor:pointer;">
+        导入 CSV 名单或恢复 JSON 备份
+        <input id="file-import-input" type="file" accept=".csv,.json" class="hidden" />
+      </label>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-top:8px;border-top:1px solid #f1f5f9;">
+        <span style="font-size:12px;color:#64748b;">共 <b id="total-count-label"></b> 名学生</span>
+        <button id="btn-reset-data" type="button" style="padding:6px 12px;border-radius:8px;background:#fff1f2;color:#be123c;font-size:12px;font-weight:600;">重置全部记录</button>
       </div>
     </div>
   </div>
 
-  <!-- Import / Backup Modal -->
-  <div id="import-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full sm:max-w-md rounded-t-2xl sm:rounded-2xl p-5 space-y-4 shadow-xl">
-      <div class="flex items-center justify-between">
-        <h2 class="text-base font-bold text-slate-900">导入名单与数据备份</h2>
-        <button id="btn-close-import" type="button" class="text-slate-400 hover:text-slate-600 text-lg px-2">✕</button>
+  <!-- Random Pick Modal -->
+  <div id="random-modal" class="hidden modal-mask">
+    <div class="modal-body">
+      <div class="modal-head">
+        <div class="modal-title">课堂随机抽背</div>
+        <button id="btn-close-random" type="button" class="btn-close">✕</button>
       </div>
-      <div class="space-y-3 text-sm text-slate-600">
-        <p>已默认加载七年级 1–5 班共 <span id="total-count-label" class="font-semibold text-slate-900"></span> 名学生。你也可以导入 CSV 名单（含“班级、学号、姓名”列）或恢复 JSON 备份：</p>
-        <label class="block w-full text-center py-3 px-4 rounded-xl border-2 border-dashed border-blue-300 bg-blue-50 text-blue-700 font-medium cursor-pointer hover:bg-blue-100">
-          选择 CSV 或 JSON 文件导入
-          <input id="file-import-input" type="file" accept=".csv,.json" class="hidden" />
-        </label>
-        <div class="flex items-center justify-between pt-2 border-t border-slate-100">
-          <button id="btn-export-json" type="button" class="px-3 py-2 text-xs sm:text-sm rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200">
-            下载 JSON 备份
-          </button>
-          <button id="btn-reset-data" type="button" class="px-3 py-2 text-xs sm:text-sm rounded-xl bg-rose-50 text-rose-700 hover:bg-rose-100">
-            重置为初始名单
-          </button>
-        </div>
+      <div style="padding:16px;border-radius:14px;background:#f8fafc;border:1px solid #e2e8f0;text-align:center;">
+        <div id="random-meta" style="font-size:12px;color:#64748b;"></div>
+        <div id="random-name" style="font-size:24px;font-weight:800;margin:6px 0;"></div>
+        <div id="random-cur-status" style="font-size:12px;color:#64748b;"></div>
+      </div>
+      <div id="random-status-btns" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
+        <button type="button" data-rand-status="通过" style="padding:10px;border-radius:10px;background:#059669;color:#fff;font-size:13px;font-weight:700;">通过</button>
+        <button type="button" data-rand-status="未通过" style="padding:10px;border-radius:10px;background:#e11d48;color:#fff;font-size:13px;font-weight:700;">未通过</button>
+        <button type="button" data-rand-status="未检查" style="padding:10px;border-radius:10px;background:#475569;color:#fff;font-size:13px;font-weight:700;">未检查</button>
+      </div>
+      <div style="display:flex;justify-content:flex-end;">
+        <button id="btn-next-random" type="button" style="padding:8px 16px;border-radius:10px;background:#7c3aed;color:#fff;font-size:13px;font-weight:600;">换一位</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chapters Edit Modal -->
+  <div id="chapters-modal" class="hidden modal-mask">
+    <div class="modal-body">
+      <div class="modal-head">
+        <div class="modal-title">修改章节名称</div>
+        <button id="btn-close-chapters" type="button" class="btn-close">✕</button>
+      </div>
+      <div id="chapters-edit-list" style="display:flex;flex-direction:column;gap:8px;"></div>
+      <div style="display:flex;gap:8px;">
+        <input id="new-chapter-name" type="text" placeholder="新增背诵任务" style="flex:1;padding:7px 10px;border:1px solid #cbd5e1;border-radius:10px;font-size:13px;" />
+        <button id="btn-add-chapter" type="button" style="padding:7px 12px;border-radius:10px;background:#2563eb;color:#fff;font-size:13px;font-weight:600;">添加</button>
+      </div>
+      <div style="display:flex;justify-content:flex-end;">
+        <button id="btn-save-chapters" type="button" style="padding:8px 16px;border-radius:10px;background:#0f172a;color:#fff;font-size:13px;font-weight:600;">保存</button>
       </div>
     </div>
   </div>
 
   <!-- Confirm Reset Modal -->
-  <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-    <div class="bg-white w-full max-w-sm rounded-2xl p-5 space-y-4 shadow-xl">
-      <h3 class="text-base font-bold text-slate-900">确认重置全部背诵记录？</h3>
-      <p class="text-sm text-slate-600">重置后将恢复为初始 1–5 班名单，所有章节状态将清空为“未检查”。建议先导出表格或 JSON 备份。</p>
-      <div class="flex justify-end gap-2">
-        <button id="btn-cancel-reset" type="button" class="px-4 py-2 text-sm rounded-xl bg-slate-100 text-slate-700">取消</button>
-        <button id="btn-confirm-reset" type="button" class="px-4 py-2 text-sm font-medium rounded-xl bg-rose-600 text-white">确认重置</button>
+  <div id="confirm-modal" class="hidden modal-mask">
+    <div class="modal-body">
+      <div class="modal-title">确认重置全部背诵记录？</div>
+      <p style="font-size:13px;color:#475569;">重置后将恢复为初始 1–5 班名单，所有状态清空为“未检查”。</p>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button id="btn-cancel-reset" type="button" class="btn-sm">取消</button>
+        <button id="btn-confirm-reset" type="button" style="padding:7px 14px;border-radius:8px;background:#e11d48;color:#fff;font-size:13px;font-weight:600;">确认重置</button>
       </div>
     </div>
   </div>
 
   <!-- Batch Confirm Modal -->
-  <div id="batch-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-    <div class="bg-white w-full max-w-sm rounded-2xl p-5 space-y-4 shadow-xl">
-      <h3 class="text-base font-bold text-slate-900">批量设为“通过”</h3>
-      <p id="batch-modal-desc" class="text-sm text-slate-600"></p>
-      <div class="flex justify-end gap-2">
-        <button id="btn-cancel-batch" type="button" class="px-4 py-2 text-sm rounded-xl bg-slate-100 text-slate-700">取消</button>
-        <button id="btn-confirm-batch" type="button" class="px-4 py-2 text-sm font-medium rounded-xl bg-blue-600 text-white">确认批量设置</button>
+  <div id="batch-modal" class="hidden modal-mask">
+    <div class="modal-body">
+      <div class="modal-title">批量设为“通过”</div>
+      <p id="batch-modal-desc" style="font-size:13px;color:#475569;"></p>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button id="btn-cancel-batch" type="button" class="btn-sm">取消</button>
+        <button id="btn-confirm-batch" type="button" style="padding:7px 14px;border-radius:8px;background:#2563eb;color:#fff;font-size:13px;font-weight:600;">确认设置</button>
       </div>
     </div>
   </div>
 
-  <!-- Add to Home Screen Modal -->
-  <div id="pwa-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full sm:max-w-md rounded-t-2xl sm:rounded-2xl p-5 space-y-4 shadow-xl">
-      <div class="flex items-center justify-between">
-        <h2 class="text-base font-bold text-slate-900">添加到手机桌面</h2>
-        <button id="btn-close-pwa" type="button" class="text-slate-400 hover:text-slate-600 text-lg px-2">✕</button>
-      </div>
-      <div class="space-y-3 text-sm text-slate-600 leading-relaxed">
-        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
-          <div class="font-semibold text-slate-900">1. 先让网页在网址下打开（仅需一次）</div>
-          <p class="text-xs">将本 HTML 文件重命名为 <code class="px-1 py-0.5 bg-slate-200 rounded">index.html</code> 后上传到任意免费静态托管（如 GitHub Pages、Cloudflare Pages 或学校内网空间），获得一个网址。</p>
-        </div>
-        <div class="p-3 rounded-xl bg-blue-50 border border-blue-200 space-y-1">
-          <div class="font-semibold text-blue-900">2. 苹果手机（Safari 浏览器）</div>
-          <p class="text-xs text-blue-800">打开网址 → 点击底部中间的 <strong>分享图标</strong> → 往下滑选择 <strong>“添加到主屏幕”</strong> → 点右上角“添加”。</p>
-        </div>
-        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 space-y-1">
-          <div class="font-semibold text-emerald-900">3. 安卓手机（Chrome / 手机自带浏览器）</div>
-          <p class="text-xs text-emerald-800">打开网址 → 点击右上角或底部的 <strong>菜单（⋮ 或 ≡）</strong> → 选择 <strong>“添加到主屏幕 / 创建桌面快捷方式”</strong>。</p>
-        </div>
-      </div>
-      <div class="flex justify-end">
-        <button id="btn-ok-pwa" type="button" class="px-4 py-2 text-sm font-medium rounded-xl bg-slate-900 text-white">知道了</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast -->
-  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-slate-900 text-white text-xs sm:text-sm shadow-lg transition-opacity"></div>
+  <div id="toast" class="hidden toast"></div>
 
   <script>
-    const STORAGE_KEY = "geo_grade7_recitation_v4";
-    const LEGACY_KEYS = ["geo_grade7_recitation_v3", "geo_grade7_recitation_v2", "geo_grade7_recitation_v1"];
+    const STORAGE_KEY = "geo_grade7_recitation_v5";
+    const LEGACY_KEYS = ["geo_grade7_recitation_v4", "geo_grade7_recitation_v3", "geo_grade7_recitation_v2", "geo_grade7_recitation_v1"];
     const DEFAULT_CHAPTERS = [
       { id: "第一章", label: "第一章" },
       { id: "第二章", label: "第二章" },
@@ -588,69 +461,38 @@
       { id: "第五章", label: "第五章" },
       { id: "第六章", label: "第六章" }
     ];
-    const STATUSES = ["通过", "复背", "未通过", "未检查"];
+    const STATUSES = ["通过", "未通过", "未检查"];
     const DEFAULT_STATUS = "未检查";
-    const STATUS_PRIORITY = { "未通过": 0, "复背": 1, "未检查": 2, "通过": 3 };
+    const STATUS_PRIORITY = { "未通过": 0, "未检查": 1, "通过": 2 };
 
     const DEFAULT_STUDENTS = [{"cls": "1班", "rank": "1", "stu_id": "26018", "name": "拜唯清"}, {"cls": "1班", "rank": "2", "stu_id": "26025", "name": "石袁荣"}, {"cls": "1班", "rank": "2", "stu_id": "26046", "name": "周穆泽"}, {"cls": "1班", "rank": "4", "stu_id": "26003", "name": "黄静雯"}, {"cls": "1班", "rank": "4", "stu_id": "26026", "name": "马昊天"}, {"cls": "1班", "rank": "6", "stu_id": "26040", "name": "徐梦婷"}, {"cls": "1班", "rank": "7", "stu_id": "26029", "name": "王璇"}, {"cls": "1班", "rank": "7", "stu_id": "26039", "name": "马天民"}, {"cls": "1班", "rank": "9", "stu_id": "26002", "name": "周强"}, {"cls": "1班", "rank": "9", "stu_id": "26010", "name": "李国辉"}, {"cls": "1班", "rank": "11", "stu_id": "26041", "name": "马瀚"}, {"cls": "1班", "rank": "12", "stu_id": "26006", "name": "拜媛婷"}, {"cls": "1班", "rank": "13", "stu_id": "26017", "name": "汪若楠"}, {"cls": "1班", "rank": "14", "stu_id": "26022", "name": "马凌萱"}, {"cls": "1班", "rank": "15", "stu_id": "26005", "name": "韩学礼"}, {"cls": "1班", "rank": "16", "stu_id": "26019", "name": "孙嘉祺"}, {"cls": "1班", "rank": "17", "stu_id": "26032", "name": "唐和欣"}, {"cls": "1班", "rank": "18", "stu_id": "26027", "name": "王啸"}, {"cls": "1班", "rank": "19", "stu_id": "26024", "name": "马昕"}, {"cls": "1班", "rank": "19", "stu_id": "26028", "name": "周鸿斌"}, {"cls": "1班", "rank": "19", "stu_id": "26037", "name": "常成阳"}, {"cls": "1班", "rank": "22", "stu_id": "26007", "name": "李思雨"}, {"cls": "1班", "rank": "23", "stu_id": "26043", "name": "沈欣怡"}, {"cls": "1班", "rank": "24", "stu_id": "26001", "name": "韩景丽"}, {"cls": "1班", "rank": "25", "stu_id": "26020", "name": "周忆萱"}, {"cls": "1班", "rank": "26", "stu_id": "26009", "name": "缐忠麒"}, {"cls": "1班", "rank": "26", "stu_id": "26033", "name": "沈鲍荷"}, {"cls": "1班", "rank": "28", "stu_id": "26015", "name": "马芮雪"}, {"cls": "1班", "rank": "28", "stu_id": "26047", "name": "王嘉欣"}, {"cls": "1班", "rank": "30", "stu_id": "26016", "name": "赵艺萌"}, {"cls": "1班", "rank": "31", "stu_id": "26038", "name": "王仁轩"}, {"cls": "1班", "rank": "32", "stu_id": "26013", "name": "马小轩"}, {"cls": "1班", "rank": "33", "stu_id": "26035", "name": "马自福"}, {"cls": "1班", "rank": "34", "stu_id": "26042", "name": "杨凯安"}, {"cls": "1班", "rank": "35", "stu_id": "26044", "name": "杨悦"}, {"cls": "1班", "rank": "36", "stu_id": "26045", "name": "冶君杰"}, {"cls": "1班", "rank": "37", "stu_id": "26031", "name": "牛犇犇"}, {"cls": "1班", "rank": "38", "stu_id": "26023", "name": "张玉艳"}, {"cls": "1班", "rank": "39", "stu_id": "26036", "name": "杜文强"}, {"cls": "1班", "rank": "40", "stu_id": "26011", "name": "牟雯雯"}, {"cls": "1班", "rank": "40", "stu_id": "26012", "name": "李玉如"}, {"cls": "1班", "rank": "40", "stu_id": "26034", "name": "张光平"}, {"cls": "1班", "rank": "43", "stu_id": "26008", "name": "白静茹"}, {"cls": "1班", "rank": "44", "stu_id": "26014", "name": "费翔"}, {"cls": "1班", "rank": "45", "stu_id": "26004", "name": "牟尚婷"}, {"cls": "1班", "rank": "-", "stu_id": "26021", "name": "卓磊"}, {"cls": "2班", "rank": "1", "stu_id": "26054", "name": "马宗尚"}, {"cls": "2班", "rank": "1", "stu_id": "26058", "name": "马萱"}, {"cls": "2班", "rank": "1", "stu_id": "26065", "name": "黄智博"}, {"cls": "2班", "rank": "1", "stu_id": "26082", "name": "马顺荣"}, {"cls": "2班", "rank": "1", "stu_id": "26091", "name": "何婕"}, {"cls": "2班", "rank": "6", "stu_id": "26069", "name": "张怡婷"}, {"cls": "2班", "rank": "6", "stu_id": "26075", "name": "马煜凡"}, {"cls": "2班", "rank": "6", "stu_id": "26083", "name": "马驰"}, {"cls": "2班", "rank": "9", "stu_id": "26060", "name": "唐嘉铭"}, {"cls": "2班", "rank": "9", "stu_id": "26062", "name": "刘子瑜"}, {"cls": "2班", "rank": "9", "stu_id": "26073", "name": "王凯玥"}, {"cls": "2班", "rank": "9", "stu_id": "26086", "name": "张若懿"}, {"cls": "2班", "rank": "13", "stu_id": "26056", "name": "康晶晶"}, {"cls": "2班", "rank": "13", "stu_id": "26071", "name": "马博"}, {"cls": "2班", "rank": "13", "stu_id": "26076", "name": "郝成华"}, {"cls": "2班", "rank": "16", "stu_id": "26049", "name": "马安祺"}, {"cls": "2班", "rank": "16", "stu_id": "26057", "name": "王欣悦"}, {"cls": "2班", "rank": "16", "stu_id": "26070", "name": "马敬怡"}, {"cls": "2班", "rank": "16", "stu_id": "26078", "name": "刘博"}, {"cls": "2班", "rank": "20", "stu_id": "26084", "name": "陈馨"}, {"cls": "2班", "rank": "21", "stu_id": "26051", "name": "马妍"}, {"cls": "2班", "rank": "21", "stu_id": "26088", "name": "赵诚霖"}, {"cls": "2班", "rank": "21", "stu_id": "26089", "name": "肖瑞菡"}, {"cls": "2班", "rank": "24", "stu_id": "26050", "name": "杨国强"}, {"cls": "2班", "rank": "24", "stu_id": "26067", "name": "张文轩"}, {"cls": "2班", "rank": "26", "stu_id": "26052", "name": "韩琪"}, {"cls": "2班", "rank": "26", "stu_id": "26080", "name": "何浩楠"}, {"cls": "2班", "rank": "28", "stu_id": "26074", "name": "马雨萱"}, {"cls": "2班", "rank": "28", "stu_id": "26077", "name": "马艾钰"}, {"cls": "2班", "rank": "28", "stu_id": "26081", "name": "马凯瑞"}, {"cls": "2班", "rank": "31", "stu_id": "26064", "name": "马思雨"}, {"cls": "2班", "rank": "31", "stu_id": "26066", "name": "高文昊"}, {"cls": "2班", "rank": "33", "stu_id": "26068", "name": "费培园"}, {"cls": "2班", "rank": "33", "stu_id": "26072", "name": "蒲俊怡"}, {"cls": "2班", "rank": "35", "stu_id": "26087", "name": "马蕊"}, {"cls": "2班", "rank": "36", "stu_id": "26079", "name": "费丽菡"}, {"cls": "2班", "rank": "37", "stu_id": "26063", "name": "马睿哲"}, {"cls": "2班", "rank": "37", "stu_id": "26090", "name": "王怀婷"}, {"cls": "2班", "rank": "39", "stu_id": "26061", "name": "马天悦"}, {"cls": "2班", "rank": "39", "stu_id": "26094", "name": "郭雨欣"}, {"cls": "2班", "rank": "41", "stu_id": "26085", "name": "马嘉晨"}, {"cls": "2班", "rank": "41", "stu_id": "26095", "name": "马萍"}, {"cls": "2班", "rank": "43", "stu_id": "26053", "name": "喇心妍"}, {"cls": "2班", "rank": "44", "stu_id": "26059", "name": "张晓岚"}, {"cls": "2班", "rank": "45", "stu_id": "26092", "name": "王梓涵"}, {"cls": "2班", "rank": "46", "stu_id": "26055", "name": "穆佳怡"}, {"cls": "2班", "rank": "47", "stu_id": "26096", "name": "马璐娜"}, {"cls": "3班", "rank": "1", "stu_id": "26142", "name": "周子梅"}, {"cls": "3班", "rank": "2", "stu_id": "26112", "name": "马欣睿"}, {"cls": "3班", "rank": "3", "stu_id": "26108", "name": "董广宇"}, {"cls": "3班", "rank": "4", "stu_id": "26143", "name": "庞程"}, {"cls": "3班", "rank": "5", "stu_id": "26144", "name": "马思远"}, {"cls": "3班", "rank": "6", "stu_id": "26106", "name": "陈泽涛"}, {"cls": "3班", "rank": "6", "stu_id": "26118", "name": "汪梓童"}, {"cls": "3班", "rank": "8", "stu_id": "26105", "name": "马学英"}, {"cls": "3班", "rank": "8", "stu_id": "26131", "name": "马夢泽"}, {"cls": "3班", "rank": "10", "stu_id": "26130", "name": "牟志涛"}, {"cls": "3班", "rank": "11", "stu_id": "26129", "name": "任嘉奕"}, {"cls": "3班", "rank": "12", "stu_id": "26103", "name": "马浩"}, {"cls": "3班", "rank": "13", "stu_id": "26102", "name": "林皓"}, {"cls": "3班", "rank": "14", "stu_id": "26126", "name": "毛瑞琪"}, {"cls": "3班", "rank": "15", "stu_id": "26099", "name": "牟涛"}, {"cls": "3班", "rank": "15", "stu_id": "26134", "name": "肖乐欣"}, {"cls": "3班", "rank": "17", "stu_id": "26097", "name": "马垚"}, {"cls": "3班", "rank": "17", "stu_id": "26125", "name": "马芯怡"}, {"cls": "3班", "rank": "19", "stu_id": "26109", "name": "王雯雯"}, {"cls": "3班", "rank": "20", "stu_id": "26098", "name": "马天"}, {"cls": "3班", "rank": "21", "stu_id": "26120", "name": "陈博辉"}, {"cls": "3班", "rank": "22", "stu_id": "26113", "name": "杨亚新"}, {"cls": "3班", "rank": "22", "stu_id": "26141", "name": "马萨雅"}, {"cls": "3班", "rank": "24", "stu_id": "26111", "name": "王琼"}, {"cls": "3班", "rank": "25", "stu_id": "26121", "name": "包瑞正"}, {"cls": "3班", "rank": "25", "stu_id": "26140", "name": "韩梓婷"}, {"cls": "3班", "rank": "27", "stu_id": "26116", "name": "石若熙"}, {"cls": "3班", "rank": "28", "stu_id": "26119", "name": "马国腾"}, {"cls": "3班", "rank": "28", "stu_id": "26138", "name": "赵瑞博"}, {"cls": "3班", "rank": "30", "stu_id": "26117", "name": "牟宇翔"}, {"cls": "3班", "rank": "31", "stu_id": "26128", "name": "马瑞玲"}, {"cls": "3班", "rank": "32", "stu_id": "26101", "name": "甘欣怡"}, {"cls": "3班", "rank": "33", "stu_id": "26139", "name": "马伊朵"}, {"cls": "3班", "rank": "34", "stu_id": "26136", "name": "马婧"}, {"cls": "3班", "rank": "35", "stu_id": "26122", "name": "唐子浩"}, {"cls": "3班", "rank": "36", "stu_id": "26132", "name": "周世豪"}, {"cls": "3班", "rank": "37", "stu_id": "26107", "name": "毛运涛"}, {"cls": "3班", "rank": "37", "stu_id": "26124", "name": "苟慧琴"}, {"cls": "3班", "rank": "39", "stu_id": "26104", "name": "马玉轩"}, {"cls": "3班", "rank": "39", "stu_id": "26123", "name": "徐梓凯"}, {"cls": "3班", "rank": "41", "stu_id": "26110", "name": "牟婉婷"}, {"cls": "3班", "rank": "41", "stu_id": "26137", "name": "马米拉"}, {"cls": "3班", "rank": "43", "stu_id": "26135", "name": "赵梓涵"}, {"cls": "3班", "rank": "44", "stu_id": "26145", "name": "牟文杰"}, {"cls": "3班", "rank": "45", "stu_id": "26114", "name": "张小婷"}, {"cls": "3班", "rank": "45", "stu_id": "26115", "name": "熊文彬"}, {"cls": "3班", "rank": "47", "stu_id": "26100", "name": "马俊成"}, {"cls": "3班", "rank": "48", "stu_id": "26133", "name": "武国明"}, {"cls": "3班", "rank": "49", "stu_id": "26127", "name": "冯玉婷"}, {"cls": "4班", "rank": "1", "stu_id": "26178", "name": "周蓉"}, {"cls": "4班", "rank": "2", "stu_id": "26158", "name": "张海峰"}, {"cls": "4班", "rank": "2", "stu_id": "26169", "name": "张恩赐"}, {"cls": "4班", "rank": "4", "stu_id": "26177", "name": "高雨萱"}, {"cls": "4班", "rank": "4", "stu_id": "26192", "name": "高惠娜"}, {"cls": "4班", "rank": "6", "stu_id": "26191", "name": "张兴凯"}, {"cls": "4班", "rank": "7", "stu_id": "26159", "name": "王忠成"}, {"cls": "4班", "rank": "8", "stu_id": "26186", "name": "张涛"}, {"cls": "4班", "rank": "9", "stu_id": "26176", "name": "马欣"}, {"cls": "4班", "rank": "10", "stu_id": "26151", "name": "刘文慧"}, {"cls": "4班", "rank": "11", "stu_id": "26167", "name": "马翊阳"}, {"cls": "4班", "rank": "12", "stu_id": "26163", "name": "马雅琛"}, {"cls": "4班", "rank": "13", "stu_id": "26184", "name": "周呇"}, {"cls": "4班", "rank": "14", "stu_id": "26150", "name": "何安祺"}, {"cls": "4班", "rank": "14", "stu_id": "26193", "name": "马素萍"}, {"cls": "4班", "rank": "16", "stu_id": "26152", "name": "荆若汐"}, {"cls": "4班", "rank": "17", "stu_id": "26161", "name": "琐琦"}, {"cls": "4班", "rank": "18", "stu_id": "26153", "name": "马悦"}, {"cls": "4班", "rank": "18", "stu_id": "26155", "name": "马国强"}, {"cls": "4班", "rank": "20", "stu_id": "26148", "name": "马雨琪"}, {"cls": "4班", "rank": "21", "stu_id": "26162", "name": "马雨泽"}, {"cls": "4班", "rank": "21", "stu_id": "26189", "name": "石若涵"}, {"cls": "4班", "rank": "23", "stu_id": "26156", "name": "马蕊娜"}, {"cls": "4班", "rank": "24", "stu_id": "26171", "name": "马涛"}, {"cls": "4班", "rank": "25", "stu_id": "26168", "name": "王雅林"}, {"cls": "4班", "rank": "25", "stu_id": "26170", "name": "田浩宇"}, {"cls": "4班", "rank": "27", "stu_id": "26154", "name": "沈靖瑶"}, {"cls": "4班", "rank": "27", "stu_id": "26188", "name": "马欣怡"}, {"cls": "4班", "rank": "29", "stu_id": "26187", "name": "马斌"}, {"cls": "4班", "rank": "30", "stu_id": "26147", "name": "马淳好"}, {"cls": "4班", "rank": "30", "stu_id": "26157", "name": "王海涛"}, {"cls": "4班", "rank": "32", "stu_id": "26165", "name": "马博韬"}, {"cls": "4班", "rank": "33", "stu_id": "26164", "name": "何梦婷"}, {"cls": "4班", "rank": "34", "stu_id": "26181", "name": "杨佳宁"}, {"cls": "4班", "rank": "34", "stu_id": "26185", "name": "马浩娜"}, {"cls": "4班", "rank": "36", "stu_id": "26174", "name": "张子豪"}, {"cls": "4班", "rank": "37", "stu_id": "26160", "name": "林浩"}, {"cls": "4班", "rank": "38", "stu_id": "26173", "name": "慈文浩"}, {"cls": "4班", "rank": "38", "stu_id": "26180", "name": "姚雨馨"}, {"cls": "4班", "rank": "40", "stu_id": "26149", "name": "鲁航"}, {"cls": "4班", "rank": "41", "stu_id": "26182", "name": "杨齐萱"}, {"cls": "4班", "rank": "42", "stu_id": "26175", "name": "郝光彤"}, {"cls": "4班", "rank": "42", "stu_id": "26179", "name": "郭亚欣"}, {"cls": "4班", "rank": "44", "stu_id": "26172", "name": "马润泽"}, {"cls": "4班", "rank": "45", "stu_id": "26166", "name": "赵子贤"}, {"cls": "4班", "rank": "45", "stu_id": "26190", "name": "马浩杰"}, {"cls": "4班", "rank": "47", "stu_id": "26146", "name": "白轾渊"}, {"cls": "4班", "rank": "48", "stu_id": "26183", "name": "牟梅娜"}, {"cls": "5班", "rank": "1", "stu_id": "26198", "name": "马正豪"}, {"cls": "5班", "rank": "2", "stu_id": "26236", "name": "阮琨"}, {"cls": "5班", "rank": "3", "stu_id": "26228", "name": "赵旭海"}, {"cls": "5班", "rank": "4", "stu_id": "26208", "name": "冯安琪"}, {"cls": "5班", "rank": "5", "stu_id": "26230", "name": "徐之越"}, {"cls": "5班", "rank": "5", "stu_id": "26242", "name": "陈笑"}, {"cls": "5班", "rank": "7", "stu_id": "26227", "name": "马欣怡"}, {"cls": "5班", "rank": "8", "stu_id": "26200", "name": "马若霏"}, {"cls": "5班", "rank": "9", "stu_id": "26219", "name": "李自杰"}, {"cls": "5班", "rank": "10", "stu_id": "26210", "name": "杨国杰"}, {"cls": "5班", "rank": "11", "stu_id": "26233", "name": "黄文静"}, {"cls": "5班", "rank": "12", "stu_id": "26199", "name": "王健"}, {"cls": "5班", "rank": "12", "stu_id": "26223", "name": "马安格"}, {"cls": "5班", "rank": "14", "stu_id": "26197", "name": "范玉涛"}, {"cls": "5班", "rank": "14", "stu_id": "26206", "name": "孙博文"}, {"cls": "5班", "rank": "14", "stu_id": "26238", "name": "何妙淇"}, {"cls": "5班", "rank": "17", "stu_id": "26209", "name": "贾子凡"}, {"cls": "5班", "rank": "17", "stu_id": "26239", "name": "赵鸿博"}, {"cls": "5班", "rank": "19", "stu_id": "26205", "name": "王子阳"}, {"cls": "5班", "rank": "20", "stu_id": "26222", "name": "马易泽"}, {"cls": "5班", "rank": "20", "stu_id": "26237", "name": "李梦瑶"}, {"cls": "5班", "rank": "22", "stu_id": "26213", "name": "费润倩"}, {"cls": "5班", "rank": "23", "stu_id": "26235", "name": "马伟"}, {"cls": "5班", "rank": "24", "stu_id": "26211", "name": "张锐彬"}, {"cls": "5班", "rank": "25", "stu_id": "26204", "name": "周佳琪"}, {"cls": "5班", "rank": "26", "stu_id": "26221", "name": "何新军"}, {"cls": "5班", "rank": "27", "stu_id": "26201", "name": "马皓轩"}, {"cls": "5班", "rank": "28", "stu_id": "26225", "name": "张钰欣"}, {"cls": "5班", "rank": "29", "stu_id": "26202", "name": "马可慧"}, {"cls": "5班", "rank": "30", "stu_id": "26212", "name": "杨文哲"}, {"cls": "5班", "rank": "31", "stu_id": "26231", "name": "黄若彤"}, {"cls": "5班", "rank": "32", "stu_id": "26203", "name": "马天麒"}, {"cls": "5班", "rank": "33", "stu_id": "26207", "name": "马蕊"}, {"cls": "5班", "rank": "34", "stu_id": "26218", "name": "王嘉楠"}, {"cls": "5班", "rank": "34", "stu_id": "26240", "name": "马丽娜"}, {"cls": "5班", "rank": "36", "stu_id": "26234", "name": "马丽焓"}, {"cls": "5班", "rank": "37", "stu_id": "26214", "name": "何鸿瑞"}, {"cls": "5班", "rank": "37", "stu_id": "26226", "name": "马雅轩"}, {"cls": "5班", "rank": "39", "stu_id": "26215", "name": "张瑞瑞"}, {"cls": "5班", "rank": "40", "stu_id": "26241", "name": "康铭慧"}, {"cls": "5班", "rank": "41", "stu_id": "26220", "name": "费嘉皓"}, {"cls": "5班", "rank": "42", "stu_id": "26216", "name": "王佳怡"}, {"cls": "5班", "rank": "42", "stu_id": "26229", "name": "程佳萱"}, {"cls": "5班", "rank": "44", "stu_id": "26196", "name": "陈亚兰"}, {"cls": "5班", "rank": "44", "stu_id": "26232", "name": "胡心怡"}, {"cls": "5班", "rank": "46", "stu_id": "26217", "name": "马鸿伟"}, {"cls": "5班", "rank": "47", "stu_id": "26224", "name": "肖逸凡"}];
-
-    const STATUS_STYLES = {
-      "通过": {
-        activeBtn: "bg-emerald-600 text-white border-emerald-600 shadow-sm",
-        idleBtn: "bg-white text-slate-600 border-slate-200 hover:bg-emerald-50",
-        cardStat: "bg-emerald-50 border-emerald-200 text-emerald-800",
-        dot: "bg-emerald-500 text-white"
-      },
-      "复背": {
-        activeBtn: "bg-amber-500 text-white border-amber-500 shadow-sm",
-        idleBtn: "bg-white text-slate-600 border-slate-200 hover:bg-amber-50",
-        cardStat: "bg-amber-50 border-amber-200 text-amber-800",
-        dot: "bg-amber-500 text-white"
-      },
-      "未通过": {
-        activeBtn: "bg-rose-600 text-white border-rose-600 shadow-sm",
-        idleBtn: "bg-white text-slate-600 border-slate-200 hover:bg-rose-50",
-        cardStat: "bg-rose-50 border-rose-200 text-rose-800",
-        dot: "bg-rose-500 text-white"
-      },
-      "未检查": {
-        activeBtn: "bg-slate-600 text-white border-slate-600 shadow-sm",
-        idleBtn: "bg-white text-slate-500 border-slate-200 hover:bg-slate-100",
-        cardStat: "bg-slate-100 border-slate-200 text-slate-700",
-        dot: "bg-slate-200 text-slate-600"
-      }
-    };
 
     let state = {
       chapters: DEFAULT_CHAPTERS.map(c => ({ ...c })),
       records: [],
       activeView: "record",
-      selectedClass: "全部",
+      shareMode: "groups",
+      selectedClass: "1班",
       selectedChapter: "第一章",
       statusFilter: "全部",
       sortMode: "rank",
       search: "",
-      editingNoteKey: null,
       detailStudentId: null,
       randomStudentId: null,
-      lastBackupAt: "",
       undoStack: []
     };
 
-    let classChart = null;
-    let chapterChart = null;
-
-    function makeKey(cls, stuId, name) {
-      return `${cls}__${stuId}__${name}`;
+    function makeKey(cls, stuId, name) { return `${cls}__${stuId}__${name}`; }
+    function mapStatus(st) {
+      if (st === "复背") return "未通过";
+      return STATUSES.includes(st) ? st : DEFAULT_STATUS;
     }
-
     function nowStamp() {
       const d = new Date();
-      const mm = String(d.getMonth() + 1).padStart(2, "0");
-      const dd = String(d.getDate()).padStart(2, "0");
-      const hh = String(d.getHours()).padStart(2, "0");
-      const mi = String(d.getMinutes()).padStart(2, "0");
-      return `${mm}/${dd} ${hh}:${mi}`;
+      return `${String(d.getMonth()+1).padStart(2,"0")}/${String(d.getDate()).padStart(2,"0")} ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`;
+    }
+    function escapeHtml(str) {
+      return String(str).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
     }
 
     function createInitialRecords() {
@@ -665,7 +507,6 @@
           name: s.name,
           chapters,
           updatedAt: {},
-          starred: false,
           note: ""
         };
       });
@@ -673,10 +514,9 @@
 
     function normalizeRecord(r) {
       const def = DEFAULT_STUDENTS.find(d => d.cls === String(r.cls || "") && d.name === String(r.name || ""));
-      const chapters = r.chapters || {};
-      state.chapters.forEach(ch => {
-        if (!STATUSES.includes(chapters[ch.id])) chapters[ch.id] = DEFAULT_STATUS;
-      });
+      const chapters = {};
+      const rawCh = r.chapters || {};
+      state.chapters.forEach(ch => { chapters[ch.id] = mapStatus(rawCh[ch.id]); });
       return {
         id: r.id || makeKey(r.cls, r.stu_id, r.name),
         cls: String(r.cls || ""),
@@ -685,7 +525,6 @@
         name: String(r.name || ""),
         chapters,
         updatedAt: r.updatedAt && typeof r.updatedAt === "object" ? r.updatedAt : {},
-        starred: Boolean(r.starred),
         note: String(r.note || "")
       };
     }
@@ -696,14 +535,9 @@
         if (raw) {
           const parsed = JSON.parse(raw);
           if (parsed && Array.isArray(parsed.records) && parsed.records.length > 0) {
-            if (Array.isArray(parsed.chapters) && parsed.chapters.length > 0) {
-              state.chapters = parsed.chapters;
-            }
+            if (Array.isArray(parsed.chapters) && parsed.chapters.length > 0) state.chapters = parsed.chapters;
             state.records = parsed.records.map(normalizeRecord);
-            state.lastBackupAt = parsed.lastBackupAt || "";
-            if (!state.chapters.some(c => c.id === state.selectedChapter)) {
-              state.selectedChapter = state.chapters[0].id;
-            }
+            if (!state.chapters.some(c => c.id === state.selectedChapter)) state.selectedChapter = state.chapters[0].id;
             return;
           }
         }
@@ -711,23 +545,12 @@
           const legacyRaw = localStorage.getItem(key);
           if (legacyRaw) {
             const parsed = JSON.parse(legacyRaw);
-            if (parsed && !Array.isArray(parsed) && Array.isArray(parsed.records) && parsed.records.length > 0) {
-              if (Array.isArray(parsed.chapters) && parsed.chapters.length > 0) {
+            const arr = Array.isArray(parsed) ? parsed : (parsed && parsed.records);
+            if (Array.isArray(arr) && arr.length > 0) {
+              if (!Array.isArray(parsed) && Array.isArray(parsed.chapters) && parsed.chapters.length > 0) {
                 state.chapters = parsed.chapters;
               }
-              state.records = parsed.records.map(normalizeRecord);
-              state.lastBackupAt = parsed.lastBackupAt || "";
-              saveState();
-              return;
-            }
-            if (Array.isArray(parsed) && parsed.length > 0) {
-              state.records = parsed.map(normalizeRecord);
-              const orderMap = new Map(DEFAULT_STUDENTS.map((d, i) => [`${d.cls}__${d.name}`, i]));
-              state.records.sort((a, b) => {
-                const ia = orderMap.has(`${a.cls}__${a.name}`) ? orderMap.get(`${a.cls}__${a.name}`) : 999999;
-                const ib = orderMap.has(`${b.cls}__${b.name}`) ? orderMap.get(`${b.cls}__${b.name}`) : 999999;
-                return ia - ib;
-              });
+              state.records = arr.map(normalizeRecord);
               saveState();
               return;
             }
@@ -740,11 +563,7 @@
 
     function saveState() {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          chapters: state.chapters,
-          records: state.records,
-          lastBackupAt: state.lastBackupAt
-        }));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ chapters: state.chapters, records: state.records }));
       } catch (e) {}
     }
 
@@ -757,21 +576,11 @@
       toastTimer = setTimeout(() => el.classList.add("hidden"), 2000);
     }
 
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
     function getClasses() {
       const set = new Set(state.records.map(r => r.cls));
       const sorted = Array.from(set).sort((a, b) => {
-        const na = parseInt(a, 10);
-        const nb = parseInt(b, 10);
-        if (!isNaN(na) && !isNaN(nb)) return na - nb;
-        return a.localeCompare(b, "zh-CN");
+        const na = parseInt(a, 10), nb = parseInt(b, 10);
+        return (!isNaN(na) && !isNaN(nb)) ? na - nb : a.localeCompare(b, "zh-CN");
       });
       return ["全部", ...sorted];
     }
@@ -780,32 +589,26 @@
       return state.chapters.find(c => c.id === id) || state.chapters[0];
     }
 
+    function getScopedRecords() {
+      return state.selectedClass === "全部"
+        ? state.records
+        : state.records.filter(r => r.cls === state.selectedClass);
+    }
+
     function getFilteredRecords() {
       const q = state.search.trim().toLowerCase();
       const ch = state.selectedChapter;
-      const list = state.records.filter(r => {
-        if (state.selectedClass !== "全部" && r.cls !== state.selectedClass) return false;
+      const list = getScopedRecords().filter(r => {
         const st = r.chapters[ch] || DEFAULT_STATUS;
-        if (state.statusFilter === "重点关注") {
-          if (!r.starred) return false;
-        } else if (state.statusFilter !== "全部" && st !== state.statusFilter) {
-          return false;
-        }
+        if (state.statusFilter !== "全部" && st !== state.statusFilter) return false;
         if (q) {
-          const hit = r.name.toLowerCase().includes(q) ||
-                      r.stu_id.toLowerCase().includes(q) ||
-                      (r.note || "").toLowerCase().includes(q);
+          const hit = r.name.toLowerCase().includes(q) || r.stu_id.toLowerCase().includes(q) || (r.note || "").toLowerCase().includes(q);
           if (!hit) return false;
         }
         return true;
       });
-
-      if (state.sortMode === "need_review") {
-        return [...list].sort((a, b) => {
-          const pa = STATUS_PRIORITY[a.chapters[ch] || DEFAULT_STATUS] ?? 9;
-          const pb = STATUS_PRIORITY[b.chapters[ch] || DEFAULT_STATUS] ?? 9;
-          return pa - pb;
-        });
+      if (state.sortMode === "todo_first") {
+        return [...list].sort((a, b) => (STATUS_PRIORITY[a.chapters[ch] || DEFAULT_STATUS] ?? 9) - (STATUS_PRIORITY[b.chapters[ch] || DEFAULT_STATUS] ?? 9));
       }
       if (state.sortMode === "stu_id") {
         return [...list].sort((a, b) => a.stu_id.localeCompare(b.stu_id, "en", { numeric: true }));
@@ -814,72 +617,59 @@
     }
 
     function renderViewTabs() {
-      const tabs = document.querySelectorAll("#view-tabs button[data-view]");
-      tabs.forEach(btn => {
-        const active = btn.dataset.view === state.activeView;
-        btn.className = active
-          ? "px-3 py-1 text-xs sm:text-sm font-semibold rounded-lg bg-white text-slate-900 shadow-sm transition"
-          : "px-3 py-1 text-xs sm:text-sm font-medium rounded-lg text-slate-600 hover:text-slate-900 transition";
+      document.querySelectorAll("#view-tabs button[data-view]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.view === state.activeView);
       });
       document.getElementById("view-record").classList.toggle("hidden", state.activeView !== "record");
-      document.getElementById("view-stats").classList.toggle("hidden", state.activeView !== "stats");
-      document.getElementById("view-followup").classList.toggle("hidden", state.activeView !== "followup");
+      document.getElementById("view-share").classList.toggle("hidden", state.activeView !== "share");
+      document.getElementById("view-compare").classList.toggle("hidden", state.activeView !== "compare");
     }
 
     function renderClassTabs() {
-      const container = document.getElementById("class-tabs");
       const classes = getClasses();
-      container.innerHTML = classes.map(cls => {
-        const active = cls === state.selectedClass;
-        const clsName = active
-          ? "bg-slate-900 text-white border-slate-900"
-          : "bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200";
-        return `<button type="button" data-cls="${escapeHtml(cls)}" class="px-3 py-1.5 text-xs sm:text-sm font-medium rounded-full border shrink-0 transition ${clsName}">${cls === "全部" ? "全部班级" : escapeHtml(cls)}</button>`;
+      document.getElementById("class-tabs").innerHTML = classes.map(cls => {
+        const active = cls === state.selectedClass ? "active-cls" : "";
+        return `<button type="button" data-cls="${escapeHtml(cls)}" class="pill ${active}">${cls === "全部" ? "全部班级" : escapeHtml(cls)}</button>`;
       }).join("");
     }
 
     function renderChapterTabs() {
-      const container = document.getElementById("chapter-tabs");
-      container.innerHTML = state.chapters.map(ch => {
-        const active = ch.id === state.selectedChapter;
-        const clsName = active
-          ? "bg-blue-600 text-white border-blue-600"
-          : "bg-white text-slate-600 border-slate-200 hover:bg-blue-50";
-        return `<button type="button" data-ch="${escapeHtml(ch.id)}" class="px-3 py-1 text-xs sm:text-sm font-medium rounded-lg border shrink-0 transition ${clsName}">${escapeHtml(ch.label)}</button>`;
+      document.getElementById("chapter-tabs").innerHTML = state.chapters.map(ch => {
+        const active = ch.id === state.selectedChapter ? "active-ch" : "";
+        return `<button type="button" data-ch="${escapeHtml(ch.id)}" class="pill ch-pill ${active}">${escapeHtml(ch.label)}</button>`;
       }).join("");
     }
 
-    function renderStatsCards(list) {
-      const container = document.getElementById("stats-grid");
-      const counts = { "通过": 0, "复背": 0, "未通过": 0, "未检查": 0 };
-      list.forEach(r => {
-        const st = r.chapters[state.selectedChapter] || DEFAULT_STATUS;
+    function renderStatsStrip() {
+      const scoped = getScopedRecords();
+      const ch = state.selectedChapter;
+      const counts = { "通过": 0, "未通过": 0, "未检查": 0 };
+      scoped.forEach(r => {
+        const st = r.chapters[ch] || DEFAULT_STATUS;
         counts[st] = (counts[st] || 0) + 1;
       });
-      const total = list.length;
-      container.innerHTML = STATUSES.map(st => {
-        const cnt = counts[st];
+      const total = scoped.length;
+      const specs = [
+        { st: "通过", cls: "pass" },
+        { st: "未通过", cls: "fail" },
+        { st: "未检查", cls: "todo" }
+      ];
+      document.getElementById("stats-grid").innerHTML = specs.map(sp => {
+        const cnt = counts[sp.st];
         const pct = total > 0 ? Math.round((cnt / total) * 100) : 0;
+        const sel = state.statusFilter === sp.st ? "selected" : "";
         return `
-          <button type="button" data-stat-filter="${st}" class="text-left p-2.5 rounded-xl border transition ${STATUS_STYLES[st].cardStat}">
-            <div class="text-xs font-medium opacity-85">${st}</div>
-            <div class="text-lg sm:text-xl font-bold leading-tight mt-0.5">${cnt}<span class="text-xs font-normal ml-0.5">人</span></div>
-            <div class="text-[11px] opacity-75">${pct}%</div>
+          <button type="button" data-stat-filter="${sp.st}" class="stat-box ${sp.cls} ${sel}">
+            <div class="stat-label">${sp.st}</div>
+            <div class="stat-num">${cnt}<span>(${pct}%)</span></div>
           </button>
         `;
       }).join("");
     }
 
-    function shortChapterTag(ch, idx) {
-      const m = ch.id.match(/^第([一二三四五六七八九十]+)章$/);
-      if (m) return m[1];
-      return String(idx + 1);
-    }
-
     function renderStudents() {
+      renderStatsStrip();
       const list = getFilteredRecords();
-      renderStatsCards(list);
-
       const container = document.getElementById("student-list");
       const empty = document.getElementById("empty-state");
       document.getElementById("total-count-label").textContent = String(state.records.length);
@@ -892,114 +682,174 @@
       empty.classList.add("hidden");
 
       const ch = state.selectedChapter;
+      const showCls = state.selectedClass === "全部";
       container.innerHTML = list.map(rec => {
-        const curStatus = rec.chapters[ch] || DEFAULT_STATUS;
-        const ts = rec.updatedAt && rec.updatedAt[ch] ? rec.updatedAt[ch] : "";
-        const statusBtns = STATUSES.map(st => {
-          const isActive = st === curStatus;
-          const styleCls = isActive ? STATUS_STYLES[st].activeBtn : STATUS_STYLES[st].idleBtn;
-          return `<button type="button" data-action="set-status" data-id="${escapeHtml(rec.id)}" data-status="${st}" class="flex-1 py-2 px-1 text-xs sm:text-sm font-medium rounded-xl border transition ${styleCls}">${st}</button>`;
+        const cur = rec.chapters[ch] || DEFAULT_STATUS;
+        const btns = [
+          { st: "通过", act: "act-pass" },
+          { st: "未通过", act: "act-fail" },
+          { st: "未检查", act: "act-todo" }
+        ].map(b => {
+          const activeCls = cur === b.st ? b.act : "";
+          return `<button type="button" data-action="set-status" data-id="${escapeHtml(rec.id)}" data-status="${b.st}" class="st-btn ${activeCls}">${b.st}</button>`;
         }).join("");
 
-        const miniChapters = state.chapters.map((c, idx) => {
-          const cst = rec.chapters[c.id] || DEFAULT_STATUS;
-          const ring = c.id === ch ? "ring-2 ring-blue-500 ring-offset-1" : "";
-          return `<button type="button" data-action="jump-chapter" data-ch="${escapeHtml(c.id)}" title="${escapeHtml(c.label)}：${cst}" class="w-6 h-6 rounded-full text-[11px] font-bold flex items-center justify-center transition ${STATUS_STYLES[cst].dot} ${ring}">${shortChapterTag(c, idx)}</button>`;
-        }).join("");
-
-        const noteText = rec.note
-          ? `<span class="text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-md text-xs truncate max-w-[180px]">${escapeHtml(rec.note)}</span>`
-          : "";
-        const timeTag = ts
-          ? `<span class="text-[11px] text-slate-400 shrink-0">${escapeHtml(ts)}</span>`
-          : "";
+        const clsBadge = showCls ? `<span class="badge-cls">${escapeHtml(rec.cls)}</span>` : "";
+        const rankBadge = `<span class="badge-rank">${rec.rank && rec.rank !== "-" ? `第${escapeHtml(rec.rank)}名` : "无"}</span>`;
+        const noteTag = rec.note ? `<span class="stu-note-dot">${escapeHtml(rec.note)}</span>` : "";
 
         return `
-          <div class="bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 shadow-sm space-y-2.5">
-            <div class="flex items-center justify-between gap-2 flex-wrap">
-              <div class="flex items-center gap-2 min-w-0 flex-wrap">
-                <span class="px-2 py-0.5 text-xs font-semibold rounded-md bg-slate-100 text-slate-700 shrink-0">${escapeHtml(rec.cls)}</span>
-                <span class="px-2 py-0.5 text-xs font-bold rounded-md bg-blue-50 text-blue-700 border border-blue-200 shrink-0">${rec.rank && rec.rank !== "-" ? `第${escapeHtml(rec.rank)}名` : "无成绩"}</span>
-                <button type="button" data-action="open-detail" data-id="${escapeHtml(rec.id)}" class="text-base font-bold text-slate-900 hover:text-blue-700 underline decoration-slate-300 underline-offset-4 truncate text-left">${escapeHtml(rec.name)}</button>
-                <button type="button" data-action="toggle-star" data-id="${escapeHtml(rec.id)}" title="标记重点关注" class="text-sm px-1 leading-none ${rec.starred ? "text-amber-500" : "text-slate-300 hover:text-amber-400"}">${rec.starred ? "★" : "☆"}</button>
-                <span class="text-xs text-slate-400 shrink-0">${escapeHtml(rec.stu_id)}</span>
-                ${timeTag}
-                ${noteText}
-              </div>
-              <div class="flex items-center gap-1.5 shrink-0">
-                <div class="flex items-center gap-1 flex-wrap" aria-label="章节总览">${miniChapters}</div>
-                <button type="button" data-action="edit-note" data-id="${escapeHtml(rec.id)}" class="ml-1 px-2 py-1 text-xs rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200">备注</button>
-              </div>
+          <div class="stu-row">
+            <div class="stu-left">
+              ${clsBadge}
+              ${rankBadge}
+              <button type="button" data-action="open-detail" data-id="${escapeHtml(rec.id)}" class="stu-name">${escapeHtml(rec.name)}</button>
+              ${noteTag}
             </div>
-            <div class="flex items-center gap-1.5">
-              ${statusBtns}
-            </div>
+            <div class="stu-btns">${btns}</div>
           </div>
         `;
       }).join("");
     }
 
-    function renderStatsDashboard() {
+    function renderShareView() {
+      const scoped = getScopedRecords();
       const chObj = getChapterObj(state.selectedChapter);
-      document.getElementById("stats-table-chapter").textContent = chObj.label;
+      const clsLabel = state.selectedClass === "全部" ? "1-5班全年级" : state.selectedClass;
+      const total = scoped.length;
+      const passList = scoped.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "通过");
+      const failList = scoped.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "未通过");
+      const todoList = scoped.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "未检查");
+      const passRate = total > 0 ? Math.round((passList.length / total) * 100) : 0;
+
+      document.getElementById("share-title").textContent = `【${clsLabel}】${chObj.label} 地理背诵情况`;
+      document.getElementById("share-meta").textContent =
+        `共${total}人 · 已通过${passList.length}人（${passRate}%）· 未通过${failList.length}人 · 未检查${todoList.length}人`;
+
+      const isMatrix = state.shareMode === "matrix";
+      document.getElementById("btn-toggle-share-mode").textContent = isMatrix ? "切回三类分组" : "切到六章全览表";
+      document.getElementById("share-groups").classList.toggle("hidden", isMatrix);
+      document.getElementById("share-matrix").classList.toggle("hidden", !isMatrix);
+
+      if (!isMatrix) {
+        const groups = [
+          { title: "✅ 已通过（背诵过关）", cls: "pass", items: passList },
+          { title: "❌ 未通过（需重新背诵）", cls: "fail", items: failList },
+          { title: "⏳ 未检查（暂未背诵）", cls: "todo", items: todoList }
+        ];
+        document.getElementById("share-groups").innerHTML = groups.map(g => {
+          const chips = g.items.length > 0
+            ? g.items.map(r => `<span class="name-chip"><span>${state.selectedClass === "全部" ? escapeHtml(r.cls) : escapeHtml(r.rank)}</span>${escapeHtml(r.name)}</span>`).join("")
+            : `<span style="font-size:12px;opacity:0.65;">暂无</span>`;
+          return `
+            <div class="group-box ${g.cls}">
+              <div class="group-head">
+                <span>${g.title}</span>
+                <span>${g.items.length} 人</span>
+              </div>
+              <div class="name-grid">${chips}</div>
+            </div>
+          `;
+        }).join("");
+      } else {
+        const chHeaders = state.chapters.map((c, idx) => {
+          const m = c.label.match(/^第([一二三四五六七八九十]+)章$/);
+          return `<th>${m ? m[1] : idx + 1}</th>`;
+        }).join("");
+        const rowsHtml = scoped.map(r => {
+          const cells = state.chapters.map(c => {
+            const st = r.chapters[c.id] || DEFAULT_STATUS;
+            if (st === "通过") return `<td class="mk-pass">✓</td>`;
+            if (st === "未通过") return `<td class="mk-fail">✗</td>`;
+            return `<td class="mk-todo">—</td>`;
+          }).join("");
+          return `<tr><td class="name-col">${escapeHtml(r.rank)}. ${escapeHtml(r.name)}</td>${cells}</tr>`;
+        }).join("");
+        document.getElementById("share-matrix").innerHTML = `
+          <table class="matrix-tbl">
+            <thead><tr><th class="name-col">班排/姓名</th>${chHeaders}</tr></thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        `;
+      }
+    }
+
+    function renderAll() {
+      renderViewTabs();
+      renderClassTabs();
+      renderChapterTabs();
+      if (state.activeView === "record") renderStudents();
+      else if (state.activeView === "share") renderShareView();
+      else renderCompareView();
+    }
+
+    function renderCompareView() {
+      const chObj = getChapterObj(state.selectedChapter);
+      document.getElementById("cmp-bar-title").textContent = `各班【${chObj.label}】通过率对比`;
+      document.getElementById("cmp-table-title").textContent = `1-5班【${chObj.label}】明细对比`;
+      const clsScope = state.selectedClass === "全部" ? "1-5班整体" : state.selectedClass;
+      document.getElementById("cmp-line-title").textContent = `${clsScope} · 各章节通过率趋势`;
 
       const classes = getClasses().filter(c => c !== "全部");
+      let sumTotal = 0, sumPass = 0, sumFail = 0, sumTodo = 0;
       const rows = classes.map(cls => {
         const members = state.records.filter(r => r.cls === cls);
-        const counts = { "通过": 0, "复背": 0, "未通过": 0, "未检查": 0 };
-        members.forEach(r => {
-          const st = r.chapters[state.selectedChapter] || DEFAULT_STATUS;
-          counts[st] = (counts[st] || 0) + 1;
-        });
-        const total = members.length;
-        const rate = total > 0 ? Math.round((counts["通过"] / total) * 1000) / 10 : 0;
-        return { cls, total, ...counts, rate };
+        const passCnt = members.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "通过").length;
+        const failCnt = members.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "未通过").length;
+        const todoCnt = members.length - passCnt - failCnt;
+        const rate = members.length > 0 ? Math.round((passCnt / members.length) * 1000) / 10 : 0;
+        sumTotal += members.length; sumPass += passCnt; sumFail += failCnt; sumTodo += todoCnt;
+        return { cls, total: members.length, passCnt, failCnt, todoCnt, rate };
       });
+      const sumRate = sumTotal > 0 ? Math.round((sumPass / sumTotal) * 1000) / 10 : 0;
 
-      const tbody = document.getElementById("stats-table-body");
-      tbody.innerHTML = rows.map(r => `
+      const bodyHtml = rows.map(r => `
         <tr>
-          <td class="py-2 pr-3 font-semibold text-slate-900">${escapeHtml(r.cls)}</td>
-          <td class="py-2 px-2 text-right">${r.total}</td>
-          <td class="py-2 px-2 text-right font-semibold text-emerald-700">${r["通过"]}</td>
-          <td class="py-2 px-2 text-right font-semibold text-amber-700">${r["复背"]}</td>
-          <td class="py-2 px-2 text-right font-semibold text-rose-700">${r["未通过"]}</td>
-          <td class="py-2 px-2 text-right text-slate-500">${r["未检查"]}</td>
-          <td class="py-2 pl-2 text-right font-bold text-blue-700">${r.rate.toFixed(1)}%</td>
+          <td class="name-col" style="font-weight:700;">${escapeHtml(r.cls)}</td>
+          <td>${r.total}</td>
+          <td class="mk-pass">${r.passCnt}</td>
+          <td class="mk-fail">${r.failCnt}</td>
+          <td class="mk-todo">${r.todoCnt}</td>
+          <td style="font-weight:700;color:#1d4ed8;">${r.rate.toFixed(1)}%</td>
         </tr>
-      `).join("");
+      `).join("") + `
+        <tr style="background:#f8fafc;font-weight:700;">
+          <td class="name-col">合计</td>
+          <td>${sumTotal}</td>
+          <td class="mk-pass">${sumPass}</td>
+          <td class="mk-fail">${sumFail}</td>
+          <td class="mk-todo">${sumTodo}</td>
+          <td style="color:#1d4ed8;">${sumRate.toFixed(1)}%</td>
+        </tr>
+      `;
+      document.getElementById("cmp-table-body").innerHTML = bodyHtml;
 
-      // Chart 1: Pure SVG Bar Chart
-      const c1 = document.getElementById("chart-class-pass");
-      const w = 420, h = 230, padL = 36, padR = 14, padT = 18, padB = 30;
+      // Pure SVG Bar Chart
+      const w = 420, h = 210, padL = 36, padR = 14, padT = 18, padB = 28;
       const plotW = w - padL - padR, plotH = h - padT - padB;
       const gridLines = [0, 25, 50, 75, 100].map(v => {
         const y = padT + plotH - (v / 100) * plotH;
         return `<line x1="${padL}" y1="${y}" x2="${w - padR}" y2="${y}" stroke="#e2e8f0" stroke-width="1"/>` +
                `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="10" fill="#64748b">${v}%</text>`;
       }).join("");
-      const barStep = rows.length > 0 ? plotW / rows.length : plotW;
-      const barW = Math.min(34, barStep * 0.55);
-      const bars = rows.map((r, idx) => {
+      const step = rows.length > 0 ? plotW / rows.length : plotW;
+      const bw = Math.min(34, step * 0.55);
+      const bars = rows.map((r, i) => {
         const bh = (r.rate / 100) * plotH;
-        const x = padL + idx * barStep + (barStep - barW) / 2;
+        const x = padL + i * step + (step - bw) / 2;
         const y = padT + plotH - bh;
-        return `<rect x="${x}" y="${y}" width="${barW}" height="${bh}" rx="5" fill="#2563eb"/>` +
-               `<text x="${x + barW / 2}" y="${y - 4}" text-anchor="middle" font-size="10" font-weight="600" fill="#1e3a8a">${r.rate.toFixed(0)}%</text>` +
-               `<text x="${x + barW / 2}" y="${h - 10}" text-anchor="middle" font-size="11" fill="#334155">${escapeHtml(r.cls)}</text>`;
+        return `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="5" fill="#2563eb"/>` +
+               `<text x="${x + bw / 2}" y="${y - 4}" text-anchor="middle" font-size="10" font-weight="600" fill="#1e3a8a">${r.rate.toFixed(0)}%</text>` +
+               `<text x="${x + bw / 2}" y="${h - 8}" text-anchor="middle" font-size="11" fill="#334155">${escapeHtml(r.cls)}</text>`;
       }).join("");
-      c1.innerHTML = `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:100%;display:block;">${gridLines}${bars}</svg>`;
+      document.getElementById("cmp-bar-chart").innerHTML = `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:100%;display:block;">${gridLines}${bars}</svg>`;
 
-      // Chart 2: Pure SVG Line Chart
-      const scopeRecords = state.selectedClass === "全部"
-        ? state.records
-        : state.records.filter(r => r.cls === state.selectedClass);
-      const chRates = state.chapters.map(ch => {
-        const total = scopeRecords.length;
-        const passCnt = scopeRecords.filter(r => (r.chapters[ch.id] || DEFAULT_STATUS) === "通过").length;
-        return total > 0 ? Math.round((passCnt / total) * 1000) / 10 : 0;
+      // Pure SVG Line Chart
+      const scoped = getScopedRecords();
+      const chRates = state.chapters.map(c => {
+        const p = scoped.filter(r => (r.chapters[c.id] || DEFAULT_STATUS) === "通过").length;
+        return scoped.length > 0 ? Math.round((p / scoped.length) * 1000) / 10 : 0;
       });
-      const c2 = document.getElementById("chart-chapter-trend");
       const n = state.chapters.length;
       const pts = chRates.map((val, idx) => {
         const x = n > 1 ? padL + (idx / (n - 1)) * (plotW - 20) + 10 : padL + plotW / 2;
@@ -1008,49 +858,12 @@
       });
       const poly = pts.map(p => `${p.x},${p.y}`).join(" ");
       const dots = pts.map(p =>
-        `<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>` +
+        `<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#059669" stroke="#fff" stroke-width="1.5"/>` +
         `<text x="${p.x}" y="${p.y - 8}" text-anchor="middle" font-size="10" font-weight="600" fill="#065f46">${p.val.toFixed(0)}%</text>` +
-        `<text x="${p.x}" y="${h - 10}" text-anchor="middle" font-size="10" fill="#334155">${escapeHtml(p.label.slice(0, 4))}</text>`
+        `<text x="${p.x}" y="${h - 8}" text-anchor="middle" font-size="10" fill="#334155">${escapeHtml(p.label.slice(0, 4))}</text>`
       ).join("");
-      const lineSvg = n > 1
-        ? `<polyline fill="none" stroke="#10b981" stroke-width="2.5" points="${poly}"/>`
-        : "";
-      c2.innerHTML = `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:100%;display:block;">${gridLines}${lineSvg}${dots}</svg>`;
-    }
-
-    function buildFollowupText() {
-      const chObj = getChapterObj(state.selectedChapter);
-      const checked = Array.from(document.querySelectorAll(".followup-status-chk:checked")).map(el => el.value);
-      const classes = state.selectedClass === "全部"
-        ? getClasses().filter(c => c !== "全部")
-        : [state.selectedClass];
-
-      let totalMatched = 0;
-      const sections = [];
-      classes.forEach(cls => {
-        const items = state.records.filter(r =>
-          r.cls === cls && checked.includes(r.chapters[state.selectedChapter] || DEFAULT_STATUS)
-        );
-        if (items.length > 0) {
-          totalMatched += items.length;
-          const names = items.map(r => {
-            const st = r.chapters[state.selectedChapter] || DEFAULT_STATUS;
-            return `${r.name}（${st}）`;
-          }).join("、");
-          sections.push(`【${cls}】（${items.length}人）：${names}`);
-        }
-      });
-
-      document.getElementById("followup-subtitle").textContent =
-        `${chObj.label} · 共 ${totalMatched} 人需要跟进`;
-      if (totalMatched === 0) {
-        return `${chObj.label}：当前所选班级和状态暂无待督促学生。`;
-      }
-      return `【${chObj.label}】地理背诵待督促名单（共${totalMatched}人）：\n` + sections.join("\n");
-    }
-
-    function renderFollowup() {
-      document.getElementById("followup-preview").textContent = buildFollowupText();
+      const lineSvg = n > 1 ? `<polyline fill="none" stroke="#059669" stroke-width="2.5" points="${poly}"/>` : "";
+      document.getElementById("cmp-line-chart").innerHTML = `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:100%;display:block;">${gridLines}${lineSvg}${dots}</svg>`;
     }
 
     function pushUndo(recId, chId, prevStatus, prevTime) {
@@ -1064,90 +877,30 @@
       if (!rec) return;
       state.detailStudentId = recId;
       document.getElementById("detail-title").textContent = `${rec.cls} · ${rec.name}（第${rec.rank}名）`;
-      document.getElementById("detail-subtitle").textContent = `学号：${rec.stu_id}${rec.note ? " · 备注：" + rec.note : ""}`;
-      const list = document.getElementById("detail-chapters-list");
-      list.innerHTML = state.chapters.map(ch => {
+      document.getElementById("detail-subtitle").textContent = `学号：${rec.stu_id}`;
+      document.getElementById("detail-note-input").value = rec.note || "";
+      document.getElementById("detail-chapters-list").innerHTML = state.chapters.map(ch => {
         const cur = rec.chapters[ch.id] || DEFAULT_STATUS;
         const ts = rec.updatedAt && rec.updatedAt[ch.id] ? rec.updatedAt[ch.id] : "未记录";
-        const btns = STATUSES.map(st => {
-          const active = st === cur;
-          const cls = active ? STATUS_STYLES[st].activeBtn : STATUS_STYLES[st].idleBtn;
-          return `<button type="button" data-detail-ch="${escapeHtml(ch.id)}" data-detail-st="${st}" class="flex-1 py-1.5 text-xs font-medium rounded-lg border transition ${cls}">${st}</button>`;
-        }).join("");
+        const btns = [
+          { st: "通过", act: "act-pass" },
+          { st: "未通过", act: "act-fail" },
+          { st: "未检查", act: "act-todo" }
+        ].map(b => `<button type="button" data-detail-ch="${escapeHtml(ch.id)}" data-detail-st="${b.st}" class="st-btn ${cur === b.st ? b.act : ""}" style="flex:1;">${b.st}</button>`).join("");
         return `
-          <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
-            <div class="flex items-center justify-between text-xs">
-              <span class="font-semibold text-slate-800">${escapeHtml(ch.label)}</span>
-              <span class="text-slate-400">${escapeHtml(ts)}</span>
+          <div style="padding:8px 10px;border-radius:10px;background:#f8fafc;border:1px solid #e2e8f0;">
+            <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;">
+              <span style="font-weight:700;">${escapeHtml(ch.label)}</span>
+              <span style="color:#94a3b8;">${escapeHtml(ts)}</span>
             </div>
-            <div class="flex items-center gap-1">${btns}</div>
+            <div style="display:flex;gap:6px;">${btns}</div>
           </div>
         `;
       }).join("");
       document.getElementById("detail-modal").classList.remove("hidden");
     }
 
-    function renderAll() {
-      renderViewTabs();
-      renderClassTabs();
-      renderChapterTabs();
-      if (state.activeView === "record") {
-        renderStudents();
-      } else if (state.activeView === "stats") {
-        renderStatsDashboard();
-      } else {
-        renderFollowup();
-      }
-    }
-
-    document.getElementById("btn-undo").addEventListener("click", () => {
-      const last = state.undoStack.pop();
-      if (!last) return;
-      const rec = state.records.find(r => r.id === last.recId);
-      if (rec) {
-        rec.chapters[last.chId] = last.prevStatus;
-        if (last.prevTime) rec.updatedAt[last.chId] = last.prevTime;
-        else delete rec.updatedAt[last.chId];
-        saveState();
-        renderAll();
-        showToast(`已撤销 ${rec.name} 的状态修改`);
-      }
-      if (state.undoStack.length === 0) {
-        document.getElementById("btn-undo").classList.add("hidden");
-      }
-    });
-
-    document.getElementById("detail-chapters-list").addEventListener("click", e => {
-      const btn = e.target.closest("button[data-detail-ch]");
-      if (!btn || !state.detailStudentId) return;
-      const rec = state.records.find(r => r.id === state.detailStudentId);
-      if (!rec) return;
-      const chId = btn.dataset.detailCh;
-      const st = btn.dataset.detailSt;
-      pushUndo(rec.id, chId, rec.chapters[chId] || DEFAULT_STATUS, rec.updatedAt[chId] || "");
-      rec.chapters[chId] = st;
-      rec.updatedAt[chId] = nowStamp();
-      saveState();
-      openDetailModal(rec.id);
-      renderAll();
-    });
-    document.getElementById("btn-close-detail").addEventListener("click", () => {
-      document.getElementById("detail-modal").classList.add("hidden");
-    });
-    document.getElementById("btn-ok-detail").addEventListener("click", () => {
-      document.getElementById("detail-modal").classList.add("hidden");
-    });
-    document.getElementById("btn-detail-note").addEventListener("click", () => {
-      const rec = state.records.find(r => r.id === state.detailStudentId);
-      if (!rec) return;
-      document.getElementById("detail-modal").classList.add("hidden");
-      state.editingNoteKey = rec.id;
-      document.getElementById("note-modal-title").textContent = `备注 · ${rec.cls} ${rec.name}`;
-      document.getElementById("note-textarea").value = rec.note || "";
-      document.getElementById("note-modal").classList.remove("hidden");
-    });
-
-    // View Tabs
+    // Event bindings
     document.getElementById("view-tabs").addEventListener("click", e => {
       const btn = e.target.closest("button[data-view]");
       if (!btn) return;
@@ -1155,7 +908,6 @@
       renderAll();
     });
 
-    // Class & Chapter Tabs
     document.getElementById("class-tabs").addEventListener("click", e => {
       const btn = e.target.closest("button[data-cls]");
       if (!btn) return;
@@ -1175,7 +927,16 @@
       if (!btn) return;
       const st = btn.dataset.statFilter;
       state.statusFilter = (state.statusFilter === st) ? "全部" : st;
-      document.getElementById("status-filter").value = state.statusFilter;
+      renderStudents();
+    });
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      state.search = e.target.value;
+      renderStudents();
+    });
+
+    document.getElementById("sort-mode").addEventListener("change", e => {
+      state.sortMode = e.target.value;
       renderStudents();
     });
 
@@ -1191,51 +952,46 @@
         rec.updatedAt[state.selectedChapter] = nowStamp();
         saveState();
         renderStudents();
-      } else if (action === "toggle-star") {
-        const rec = state.records.find(r => r.id === btn.dataset.id);
-        if (!rec) return;
-        rec.starred = !rec.starred;
-        saveState();
-        renderStudents();
-        showToast(rec.starred ? `已将 ${rec.name} 设为重点关注` : `已取消 ${rec.name} 重点关注`);
       } else if (action === "open-detail") {
         openDetailModal(btn.dataset.id);
-      } else if (action === "jump-chapter") {
-        state.selectedChapter = btn.dataset.ch;
-        renderAll();
-      } else if (action === "edit-note") {
-        const rec = state.records.find(r => r.id === btn.dataset.id);
-        if (!rec) return;
-        state.editingNoteKey = rec.id;
-        document.getElementById("note-modal-title").textContent = `备注 · ${rec.cls} ${rec.name}`;
-        document.getElementById("note-textarea").value = rec.note || "";
-        document.getElementById("note-modal").classList.remove("hidden");
       }
     });
 
-    document.getElementById("search-input").addEventListener("input", e => {
-      state.search = e.target.value;
-      renderStudents();
+    document.getElementById("btn-undo").addEventListener("click", () => {
+      const last = state.undoStack.pop();
+      if (!last) return;
+      const rec = state.records.find(r => r.id === last.recId);
+      if (rec) {
+        rec.chapters[last.chId] = last.prevStatus;
+        if (last.prevTime) rec.updatedAt[last.chId] = last.prevTime;
+        else delete rec.updatedAt[last.chId];
+        saveState();
+        renderAll();
+        showToast(`已撤销 ${rec.name} 的修改`);
+      }
+      if (state.undoStack.length === 0) document.getElementById("btn-undo").classList.add("hidden");
     });
 
-    document.getElementById("status-filter").addEventListener("change", e => {
-      state.statusFilter = e.target.value;
-      renderStudents();
+    // Share View Tools
+    document.getElementById("btn-toggle-share-mode").addEventListener("click", () => {
+      state.shareMode = state.shareMode === "groups" ? "matrix" : "groups";
+      renderShareView();
     });
-
-    document.getElementById("sort-mode").addEventListener("change", e => {
-      state.sortMode = e.target.value;
-      renderStudents();
-    });
-
-    // Follow-up Copy
-    document.querySelectorAll(".followup-status-chk").forEach(chk => {
-      chk.addEventListener("change", renderFollowup);
-    });
-    document.getElementById("btn-copy-followup").addEventListener("click", () => {
-      const txt = buildFollowupText();
+    document.getElementById("btn-copy-share").addEventListener("click", () => {
+      const scoped = getScopedRecords();
+      const chObj = getChapterObj(state.selectedChapter);
+      const clsLabel = state.selectedClass === "全部" ? "1-5班" : state.selectedClass;
+      const passNames = scoped.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "通过").map(r => r.name);
+      const failNames = scoped.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "未通过").map(r => r.name);
+      const todoNames = scoped.filter(r => (r.chapters[chObj.id] || DEFAULT_STATUS) === "未检查").map(r => r.name);
+      const txt = [
+        `【${clsLabel} · ${chObj.label}】地理背诵情况：`,
+        `✅ 已通过（${passNames.length}人）：${passNames.join("、") || "暂无"}`,
+        `❌ 未通过（${failNames.length}人）：${failNames.join("、") || "暂无"}`,
+        `⏳ 未检查（${todoNames.length}人）：${todoNames.join("、") || "暂无"}`
+      ].join("\n");
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(() => showToast("已复制催背名单")).catch(() => fallbackCopy(txt));
+        navigator.clipboard.writeText(txt).then(() => showToast("已复制家长群名单")).catch(() => fallbackCopy(txt));
       } else {
         fallbackCopy(txt);
       }
@@ -1243,46 +999,62 @@
     function fallbackCopy(text) {
       const ta = document.createElement("textarea");
       ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand("copy");
-        showToast("已复制催背名单");
-      } catch (e) {
-        showToast("请手动长按文本复制");
-      }
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); showToast("已复制家长群名单"); } catch (e) { showToast("请长按文字复制"); }
       document.body.removeChild(ta);
     }
 
-    // Random Pick Modal
-    function pickRandomStudent() {
-      const scope = state.selectedClass === "全部"
-        ? state.records
-        : state.records.filter(r => r.cls === state.selectedClass);
-      const ch = state.selectedChapter;
-      const priorityPool = scope.filter(r => (r.chapters[ch] || DEFAULT_STATUS) !== "通过");
-      const pool = priorityPool.length > 0 ? priorityPool : scope;
-      if (pool.length === 0) {
-        showToast("当前班级暂无学生");
-        return;
+    // Detail Modal
+    document.getElementById("detail-chapters-list").addEventListener("click", e => {
+      const btn = e.target.closest("button[data-detail-ch]");
+      if (!btn || !state.detailStudentId) return;
+      const rec = state.records.find(r => r.id === state.detailStudentId);
+      if (!rec) return;
+      const chId = btn.dataset.detailCh, st = btn.dataset.detailSt;
+      pushUndo(rec.id, chId, rec.chapters[chId] || DEFAULT_STATUS, rec.updatedAt[chId] || "");
+      rec.chapters[chId] = st;
+      rec.updatedAt[chId] = nowStamp();
+      saveState();
+      openDetailModal(rec.id);
+      renderStudents();
+    });
+    document.getElementById("btn-close-detail").addEventListener("click", () => document.getElementById("detail-modal").classList.add("hidden"));
+    document.getElementById("btn-save-detail").addEventListener("click", () => {
+      const rec = state.records.find(r => r.id === state.detailStudentId);
+      if (rec) {
+        rec.note = document.getElementById("detail-note-input").value.trim();
+        saveState();
+        renderAll();
       }
-      const chosen = pool[Math.floor(Math.random() * pool.length)];
+      document.getElementById("detail-modal").classList.add("hidden");
+    });
+
+    // Tools Modal
+    document.getElementById("btn-open-tools").addEventListener("click", () => {
+      document.getElementById("total-count-label").textContent = String(state.records.length);
+      document.getElementById("tools-modal").classList.remove("hidden");
+    });
+    document.getElementById("btn-close-tools").addEventListener("click", () => document.getElementById("tools-modal").classList.add("hidden"));
+
+    // Random Pick
+    function pickRandomStudent() {
+      document.getElementById("tools-modal").classList.add("hidden");
+      const scope = getScopedRecords();
+      const ch = state.selectedChapter;
+      const pool = scope.filter(r => (r.chapters[ch] || DEFAULT_STATUS) !== "通过");
+      const finalPool = pool.length > 0 ? pool : scope;
+      if (finalPool.length === 0) { showToast("暂无学生"); return; }
+      const chosen = finalPool[Math.floor(Math.random() * finalPool.length)];
       state.randomStudentId = chosen.id;
-      const chObj = getChapterObj(ch);
-      document.getElementById("random-meta").textContent =
-        `${chosen.cls} · 第${chosen.rank}名 · ${chObj.label}`;
+      document.getElementById("random-meta").textContent = `${chosen.cls} · 第${chosen.rank}名 · ${getChapterObj(ch).label}`;
       document.getElementById("random-name").textContent = chosen.name;
-      document.getElementById("random-cur-status").textContent =
-        `当前状态：${chosen.chapters[ch] || DEFAULT_STATUS}`;
+      document.getElementById("random-cur-status").textContent = `当前状态：${chosen.chapters[ch] || DEFAULT_STATUS}`;
       document.getElementById("random-modal").classList.remove("hidden");
     }
     document.getElementById("btn-random-pick").addEventListener("click", pickRandomStudent);
     document.getElementById("btn-next-random").addEventListener("click", pickRandomStudent);
-    document.getElementById("btn-close-random").addEventListener("click", () => {
-      document.getElementById("random-modal").classList.add("hidden");
-    });
+    document.getElementById("btn-close-random").addEventListener("click", () => document.getElementById("random-modal").classList.add("hidden"));
     document.getElementById("random-status-btns").addEventListener("click", e => {
       const btn = e.target.closest("button[data-rand-status]");
       if (!btn || !state.randomStudentId) return;
@@ -1296,47 +1068,52 @@
       showToast(`${rec.name} 已设为${btn.dataset.randStatus}`);
     });
 
-    // Chapter Management Modal
+    // Batch Pass
+    document.getElementById("btn-batch-pass").addEventListener("click", () => {
+      document.getElementById("tools-modal").classList.add("hidden");
+      const list = getFilteredRecords();
+      if (list.length === 0) { showToast("当前列表没有学生"); return; }
+      document.getElementById("batch-modal-desc").textContent = `将当前筛选出的 ${list.length} 名学生在【${getChapterObj(state.selectedChapter).label}】全部设为“通过”吗？`;
+      document.getElementById("batch-modal").classList.remove("hidden");
+    });
+    document.getElementById("btn-cancel-batch").addEventListener("click", () => document.getElementById("batch-modal").classList.add("hidden"));
+    document.getElementById("btn-confirm-batch").addEventListener("click", () => {
+      const list = getFilteredRecords(), ts = nowStamp();
+      list.forEach(r => { r.chapters[state.selectedChapter] = "通过"; r.updatedAt[state.selectedChapter] = ts; });
+      saveState();
+      document.getElementById("batch-modal").classList.add("hidden");
+      renderAll();
+      showToast(`已将 ${list.length} 人设为通过`);
+    });
+
+    // Chapters Modal
     function renderChaptersEditor() {
-      const list = document.getElementById("chapters-edit-list");
-      list.innerHTML = state.chapters.map((ch, idx) => `
-        <div class="flex items-center gap-2">
-          <span class="text-xs text-slate-400 w-6">${idx + 1}.</span>
-          <input type="text" data-ch-edit="${escapeHtml(ch.id)}" value="${escapeHtml(ch.label)}" class="flex-1 px-3 py-1.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      document.getElementById("chapters-edit-list").innerHTML = state.chapters.map((ch, idx) => `
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="font-size:12px;color:#94a3b8;width:20px;">${idx + 1}.</span>
+          <input type="text" data-ch-edit="${escapeHtml(ch.id)}" value="${escapeHtml(ch.label)}" style="flex:1;padding:6px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;" />
         </div>
       `).join("");
     }
     document.getElementById("btn-manage-chapters").addEventListener("click", () => {
+      document.getElementById("tools-modal").classList.add("hidden");
       renderChaptersEditor();
       document.getElementById("chapters-modal").classList.remove("hidden");
     });
-    document.getElementById("btn-close-chapters").addEventListener("click", () => {
-      document.getElementById("chapters-modal").classList.add("hidden");
-    });
+    document.getElementById("btn-close-chapters").addEventListener("click", () => document.getElementById("chapters-modal").classList.add("hidden"));
     document.getElementById("btn-add-chapter").addEventListener("click", () => {
       const input = document.getElementById("new-chapter-name");
       const name = input.value.trim();
-      if (!name) {
-        showToast("请输入章节或篇目名称");
-        return;
-      }
-      if (state.chapters.some(c => c.id === name || c.label === name)) {
-        showToast("该章节已存在");
-        return;
-      }
+      if (!name) { showToast("请输入章节名称"); return; }
+      if (state.chapters.some(c => c.id === name || c.label === name)) { showToast("已存在"); return; }
       state.chapters.push({ id: name, label: name });
       state.records.forEach(r => { r.chapters[name] = DEFAULT_STATUS; });
-      input.value = "";
-      saveState();
-      renderChaptersEditor();
-      renderAll();
-      showToast(`已添加“${name}”`);
+      input.value = ""; saveState(); renderChaptersEditor(); renderAll();
     });
     document.getElementById("btn-save-chapters").addEventListener("click", () => {
       document.querySelectorAll("input[data-ch-edit]").forEach(inp => {
         const ch = state.chapters.find(c => c.id === inp.dataset.chEdit);
-        const val = inp.value.trim();
-        if (ch && val) ch.label = val;
+        if (ch && inp.value.trim()) ch.label = inp.value.trim();
       });
       saveState();
       document.getElementById("chapters-modal").classList.add("hidden");
@@ -1344,77 +1121,12 @@
       showToast("章节设置已保存");
     });
 
-    // Note Modal
-    function closeNoteModal() {
-      document.getElementById("note-modal").classList.add("hidden");
-      state.editingNoteKey = null;
-    }
-    document.getElementById("btn-close-note").addEventListener("click", closeNoteModal);
-    document.getElementById("btn-cancel-note").addEventListener("click", closeNoteModal);
-    document.getElementById("btn-save-note").addEventListener("click", () => {
-      const rec = state.records.find(r => r.id === state.editingNoteKey);
-      if (rec) {
-        rec.note = document.getElementById("note-textarea").value.trim();
-        saveState();
-        renderAll();
-        showToast("备注已保存");
-      }
-      closeNoteModal();
-    });
-
-    // Batch Pass Modal
-    document.getElementById("btn-batch-pass").addEventListener("click", () => {
-      const list = getFilteredRecords();
-      if (list.length === 0) {
-        showToast("当前列表没有学生");
-        return;
-      }
-      const chObj = getChapterObj(state.selectedChapter);
-      document.getElementById("batch-modal-desc").textContent =
-        `将当前筛选出的 ${list.length} 名学生在【${chObj.label}】全部设为“通过”吗？`;
-      document.getElementById("batch-modal").classList.remove("hidden");
-    });
-    document.getElementById("btn-cancel-batch").addEventListener("click", () => {
-      document.getElementById("batch-modal").classList.add("hidden");
-    });
-    document.getElementById("btn-confirm-batch").addEventListener("click", () => {
-      const list = getFilteredRecords();
-      const ts = nowStamp();
-      list.forEach(r => {
-        r.chapters[state.selectedChapter] = "通过";
-        r.updatedAt[state.selectedChapter] = ts;
-      });
-      saveState();
-      document.getElementById("batch-modal").classList.add("hidden");
-      renderAll();
-      showToast(`已将 ${list.length} 人设为通过`);
-    });
-
-    // PWA Modal
-    document.getElementById("btn-open-pwa").addEventListener("click", () => {
-      document.getElementById("pwa-modal").classList.remove("hidden");
-    });
-    document.getElementById("btn-close-pwa").addEventListener("click", () => {
-      document.getElementById("pwa-modal").classList.add("hidden");
-    });
-    document.getElementById("btn-ok-pwa").addEventListener("click", () => {
-      document.getElementById("pwa-modal").classList.add("hidden");
-    });
-
-    // Import / Export / Reset Modals
-    document.getElementById("btn-open-import").addEventListener("click", () => {
-      document.getElementById("import-modal").classList.remove("hidden");
-    });
-    document.getElementById("btn-close-import").addEventListener("click", () => {
-      document.getElementById("import-modal").classList.add("hidden");
-    });
+    // Reset
     document.getElementById("btn-reset-data").addEventListener("click", () => {
-      document.getElementById("import-modal").classList.add("hidden");
+      document.getElementById("tools-modal").classList.add("hidden");
       document.getElementById("confirm-modal").classList.remove("hidden");
     });
-    document.getElementById("btn-cancel-reset").addEventListener("click", () => {
-      document.getElementById("confirm-modal").classList.add("hidden");
-    });
+    document.getElementById("btn-cancel-reset").addEventListener("click", () => document.getElementById("confirm-modal").classList.add("hidden"));
     document.getElementById("btn-confirm-reset").addEventListener("click", () => {
       state.chapters = DEFAULT_CHAPTERS.map(c => ({ ...c }));
       state.selectedChapter = state.chapters[0].id;
@@ -1425,69 +1137,45 @@
       showToast("已重置为初始名单");
     });
 
-    // Export CSV
+    // Export CSV & JSON
     document.getElementById("btn-export-csv").addEventListener("click", () => {
       const headers = ["班级", "期中班排", "学号", "姓名", ...state.chapters.map(c => c.label), "备注"];
       const lines = [headers.join(",")];
       state.records.forEach(r => {
-        const row = [
-          r.cls,
-          r.rank || "-",
-          r.stu_id,
-          r.name,
-          ...state.chapters.map(ch => r.chapters[ch.id] || DEFAULT_STATUS),
-          r.note || ""
-        ].map(v => `"${String(v).replace(/"/g, '""')}"`);
-        lines.push(row.join(","));
+        lines.push([r.cls, r.rank || "-", r.stu_id, r.name, ...state.chapters.map(ch => r.chapters[ch.id] || DEFAULT_STATUS), r.note || ""]
+          .map(v => `"${String(v).replace(/"/g, '""')}"`).join(","));
       });
       const blob = new Blob(["\uFEFF" + lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
-      a.href = url;
-      a.download = "七年级地理背诵情况汇总.csv";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
+      a.href = url; a.download = "七年级地理背诵情况汇总.csv";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
       URL.revokeObjectURL(url);
-      showToast("已导出 CSV 表格");
+      showToast("已导出表格");
     });
-
-    // Export JSON
     document.getElementById("btn-export-json").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify({ chapters: state.chapters, records: state.records }, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
-      a.href = url;
-      a.download = "地理背诵记录备份.json";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
+      a.href = url; a.download = "地理背诵记录备份.json";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
       URL.revokeObjectURL(url);
       showToast("已下载 JSON 备份");
     });
 
+    // Import CSV / JSON
     function parseCsvLine(line) {
-      const res = [];
-      let cur = "", inQuotes = false;
+      const res = []; let cur = "", inQ = false;
       for (let i = 0; i < line.length; i++) {
         const ch = line[i];
-        if (ch === '"') {
-          if (inQuotes && line[i + 1] === '"') { cur += '"'; i++; }
-          else { inQuotes = !inQuotes; }
-        } else if (ch === "," && !inQuotes) {
-          res.push(cur.trim());
-          cur = "";
-        } else {
-          cur += ch;
-        }
+        if (ch === '"') { if (inQ && line[i+1] === '"') { cur += '"'; i++; } else inQ = !inQ; }
+        else if (ch === "," && !inQ) { res.push(cur.trim()); cur = ""; }
+        else cur += ch;
       }
-      res.push(cur.trim());
-      return res;
+      res.push(cur.trim()); return res;
     }
-
     document.getElementById("file-import-input").addEventListener("change", e => {
-      const file = e.target.files[0];
-      if (!file) return;
+      const file = e.target.files[0]; if (!file) return;
       const reader = new FileReader();
       reader.onload = ev => {
         const text = String(ev.target.result || "").replace(/^\uFEFF/, "");
@@ -1496,65 +1184,43 @@
             const parsed = JSON.parse(text);
             const arr = Array.isArray(parsed) ? parsed : parsed.records;
             if (!Array.isArray(arr) || arr.length === 0) throw new Error("empty");
-            if (!Array.isArray(parsed) && Array.isArray(parsed.chapters) && parsed.chapters.length > 0) {
-              state.chapters = parsed.chapters;
-            }
+            if (!Array.isArray(parsed) && Array.isArray(parsed.chapters) && parsed.chapters.length > 0) state.chapters = parsed.chapters;
             state.records = arr.map(normalizeRecord);
-            saveState();
-            document.getElementById("import-modal").classList.add("hidden");
-            renderAll();
+            saveState(); document.getElementById("tools-modal").classList.add("hidden"); renderAll();
             showToast(`已恢复 ${state.records.length} 条记录`);
-          } catch (err) {
-            showToast("JSON 文件格式不正确");
-          }
+          } catch (err) { showToast("JSON 格式不正确"); }
           return;
         }
-
         const lines = text.split(/\r?\n/).filter(l => l.trim() !== "");
-        let headerIdx = -1, colCls = -1, colName = -1, colId = -1;
+        let hIdx = -1, cCls = -1, cName = -1, cId = -1;
         for (let i = 0; i < Math.min(lines.length, 5); i++) {
-          const cols = parseCsvLine(lines[i]);
-          cols.forEach((h, idx) => {
-            if (h === "班级") colCls = idx;
-            else if (h === "姓名" || h === "学生姓名") colName = idx;
-            else if (h === "学号") colId = idx;
+          parseCsvLine(lines[i]).forEach((h, idx) => {
+            if (h === "班级") cCls = idx;
+            else if (h === "姓名" || h === "学生姓名") cName = idx;
+            else if (h === "学号") cId = idx;
           });
-          if (colCls !== -1 && colName !== -1) { headerIdx = i; break; }
+          if (cCls !== -1 && cName !== -1) { hIdx = i; break; }
         }
-        if (headerIdx === -1) {
-          showToast("未识别到“班级”和“姓名”列");
-          return;
-        }
+        if (hIdx === -1) { showToast("未识别到“班级”和“姓名”列"); return; }
         const oldMap = new Map(state.records.map(r => [`${r.cls}__${r.name}`, r]));
         const next = [];
-        for (let i = headerIdx + 1; i < lines.length; i++) {
+        for (let i = hIdx + 1; i < lines.length; i++) {
           const cols = parseCsvLine(lines[i]);
-          const cls = (cols[colCls] || "").trim();
-          const name = (cols[colName] || "").trim();
-          const stuId = colId !== -1 ? (cols[colId] || "").trim() : "";
+          const cls = (cols[cCls] || "").trim(), name = (cols[cName] || "").trim();
+          const stuId = cId !== -1 ? (cols[cId] || "").trim() : "";
           if (!cls || !name) continue;
           const prev = oldMap.get(`${cls}__${name}`);
-          if (prev) {
-            if (stuId) prev.stu_id = stuId;
-            next.push(prev);
-          } else {
-            const chapters = {};
-            state.chapters.forEach(ch => { chapters[ch.id] = DEFAULT_STATUS; });
+          if (prev) { if (stuId) prev.stu_id = stuId; next.push(prev); }
+          else {
+            const chapters = {}; state.chapters.forEach(ch => { chapters[ch.id] = DEFAULT_STATUS; });
             next.push({ id: makeKey(cls, stuId, name), cls, rank: "-", stu_id: stuId, name, chapters, updatedAt: {}, note: "" });
           }
         }
-        if (next.length === 0) {
-          showToast("未读取到有效学生名单");
-          return;
-        }
-        state.records = next;
-        saveState();
-        document.getElementById("import-modal").classList.add("hidden");
-        renderAll();
+        if (next.length === 0) { showToast("未读取到有效名单"); return; }
+        state.records = next; saveState(); document.getElementById("tools-modal").classList.add("hidden"); renderAll();
         showToast(`已导入 ${next.length} 名学生`);
       };
-      reader.readAsText(file, "utf-8");
-      e.target.value = "";
+      reader.readAsText(file, "utf-8"); e.target.value = "";
     });
 
     loadState();
